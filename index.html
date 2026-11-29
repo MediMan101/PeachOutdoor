@@ -610,6 +610,40 @@
             line-height: 1.6;
         }
 
+        /* Quick shop row (see markup in the hero) */
+        .quick-shop {
+            position: absolute;
+            z-index: 3;
+            top: 176px;
+            left: 0;
+            width: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 0 24px;
+        }
+        .quick-shop .qs-label {
+            color: #fff;
+            font-weight: 700;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
+        .quick-shop a {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: rgba(20, 20, 20, 0.82);
+            border: 2px solid #ff6b35;
+            color: #fff;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .quick-shop a:hover, .quick-shop a:focus-visible { background: #ff6b35; }
+        .quick-shop a.qs-all { background: #ff6b35; }
+
         .hero-content {
             position: absolute;
             z-index: 2;
@@ -1284,6 +1318,23 @@
                 display: none;
             }
 
+            /* Quick shop: in normal flow right under the menu bar, one sideways-scrolling row */
+            .quick-shop {
+                position: static;
+                width: 100%;
+                justify-content: flex-start;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                gap: 8px;
+                padding: 10px 12px;
+                background: #1a1a1a;
+            }
+            .quick-shop::-webkit-scrollbar { display: none; }
+            .quick-shop .qs-label { flex: 0 0 auto; font-size: 14px; }
+            .quick-shop a { flex: 0 0 auto; padding: 9px 16px; font-size: 14px; }
+
             /* Hero: push down below the fixed header (~124px on mobile), block layout */
             .hero {
                 height: auto;
@@ -1727,6 +1778,19 @@
         </script>
         <div class="hero-content">
         </div>
+        <!-- Quick shop: one tap to a brand or type page, visible on the first screen.
+             Desktop: overlays the top of the video. Phone: a sideways-scrolling row
+             directly under the menu bar, above Hot Deals. -->
+        <nav class="quick-shop" aria-label="Shop by brand or type">
+            <span class="qs-label">Shop:</span>
+            <a href="/inventory/mahindra-tractors-clanton-al">Mahindra</a>
+            <a href="/inventory/ls-tractors-clanton-al">LS Tractor</a>
+            <a href="/inventory/bad-boy-mowers-tractors-clanton-al">Bad Boy</a>
+            <a href="/inventory/zero-turn-mowers-for-sale-clanton-al">Zero-Turns</a>
+            <a href="/inventory/tractor-attachments-implements-clanton-al">Implements</a>
+            <a href="/inventory/utility-equipment-trailers-clanton-al">Trailers</a>
+            <a href="inventory.html" class="qs-all">All Inventory</a>
+        </nav>
         <div class="scroll-indicator">
             ↓ Scroll to explore
         </div>
