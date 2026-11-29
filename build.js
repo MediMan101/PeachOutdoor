@@ -595,8 +595,9 @@ const MIN_BRAND_ITEMS = 8;
 const BRANDS = [
     {
         mfg: 'Mahindra USA', name: 'Mahindra', slug: 'mahindra-tractors-clanton-al',
+        about: 'Every Mahindra tractor we sell is backed by our own parts and service shop on Christian Street in Clanton, and financing applications can be completed online. We sell to buyers across central Alabama, including Birmingham, Montgomery, Prattville and Alabaster, and ship by freight throughout the Southeast, with free freight on select units. Not sure which series fits your property? Call us with your acreage and the jobs you have in mind and we will match the tractor and implements to it.',
         guide: '/mahindra-tractors-guide.html',
-        title: 'Mahindra Tractor Dealer in Clanton, AL | Peach Outdoor',
+        title: 'Mahindra Tractors for Sale | Authorized Dealer – Clanton, AL',
         h1:    'Mahindra Tractors for Sale in Clanton, Alabama',
         desc:  'Authorized Mahindra tractor dealer in Clanton, Alabama. New and used Mahindra compact and utility tractors in stock, with on-site service and online financing.',
         blurb: 'Peach Outdoor is an authorized Mahindra dealer in Clanton, Alabama. We are a top-five Mahindra dealer in the nation. We sell new and used Mahindra compact and utility tractors off our lot on Big M Blvd, and we service them in our own shop on Christian Street after the sale. You can apply for financing online before you come out.'
@@ -605,42 +606,44 @@ const BRANDS = [
         // Model-line page: only the ROXOR series of Mahindra USA. Has no effect on
         // Mahindra item links (those keep pointing at the Mahindra brand page).
         mfg: 'Mahindra USA', series: 'ROXOR', minItems: 1, name: 'Mahindra Roxor', slug: 'mahindra-roxor-clanton-al',
-        title: 'Mahindra Roxor for Sale in Clanton, AL | Peach Outdoor',
+        title: 'Mahindra Roxor for Sale | Authorized Dealer – Clanton, AL',
         h1:    'Mahindra Roxor for Sale in Clanton, Alabama',
         desc:  'New Mahindra Roxor off-road UTVs for sale at Peach Outdoor in Clanton, Alabama. 2.7L turbo diesel, boxed steel frame, 3,500 lb towing. Call 205-280-8838.',
         blurb: 'The Mahindra Roxor is a heavy-duty, body-on-frame off-road utility vehicle with a 2.7L turbo diesel, a boxed steel frame and 3,500 lb towing capacity. Peach Outdoor is an authorized Mahindra dealer in Clanton, Alabama, and we service what we sell in our own shop. Call for current Roxor availability and pricing.'
     },
     {
         mfg: 'LS Tractor', name: 'LS Tractor', short: 'LS', slug: 'ls-tractors-clanton-al',
-        title: 'LS Tractor Dealer in Clanton, AL | Peach Outdoor',
+        about: 'Every LS tractor we sell is backed by our own parts and service shop on Christian Street in Clanton, and financing applications can be completed online. We sell to buyers across central Alabama, including Birmingham, Montgomery, Prattville and Alabaster, and ship by freight throughout the Southeast, with free freight on select units. Not sure which series fits your property? Call us with your acreage and the jobs you have in mind and we will match the tractor and implements to it.',
+        title: 'LS Tractors for Sale | Authorized LS Dealer – Clanton, AL',
         h1:    'LS Tractors for Sale in Clanton, Alabama',
         desc:  'Authorized LS Tractor dealer in Clanton, Alabama. LS compact and utility tractors, loaders and implements in stock, with on-site service and online financing.',
         blurb: 'Peach Outdoor is an authorized LS Tractor dealer in Clanton, Alabama, and LS is one of the deepest lines on our lot. We are a top-three LS dealer in the nation and the 2026 East Division Top Dealer. We stock LS compact and utility tractors along with matching LS implements, and we service what we sell in our own shop. Financing applications can be done online.'
     },
     {
         mfg: 'Bad Boy', name: 'Bad Boy', slug: 'bad-boy-mowers-tractors-clanton-al',
-        title: 'Bad Boy Mowers & Tractors Dealer in Clanton, AL | Peach Outdoor',
+        about: 'Every Bad Boy tractor we sell is backed by our own parts and service shop on Christian Street in Clanton, and financing applications can be completed online. We sell to buyers across central Alabama, including Birmingham, Montgomery, Prattville and Alabaster, and ship by freight throughout the Southeast, with free freight on select units. Not sure which series fits your property? Call us with your acreage and the jobs you have in mind and we will match the tractor and implements to it.',
+        title: 'Bad Boy Tractors & Mowers for Sale | Clanton, AL',
         h1:    'Bad Boy Mowers, Tractors and Implements in Clanton, Alabama',
         desc:  'Authorized Bad Boy dealer in Clanton, Alabama. Bad Boy zero-turn mowers, compact tractors, implements and handheld equipment in stock, with parts and service.',
         blurb: 'Peach Outdoor is an authorized Bad Boy dealer in Clanton, Alabama, a top-five Bad Boy dealer in the nation, carrying the whole line: Bad Boy compact tractors, zero-turn mowers, tractor implements and handheld equipment. Parts and service are handled in our own shop, so the Bad Boy you buy here is the one we look after.'
     },
     {
         mfg: 'IronCraft', name: 'IronCraft', slug: 'ironcraft-implements-clanton-al',
-        title: 'IronCraft Implements & Attachments | Clanton, AL | Peach Outdoor',
+        title: 'IronCraft Implements & Attachments for Sale – Clanton, AL',
         h1:    'IronCraft Tractor Implements in Clanton, Alabama',
         desc:  'IronCraft grapples, box blades, rotary cutters, disc harrows, tillers and post hole diggers in stock at Peach Outdoor in Clanton, Alabama.',
         blurb: 'IronCraft grapples, box blades, rotary cutters, disc harrows, tillers, post hole diggers and more, in stock in Clanton. Not sure what fits your tractor? Call us with the horsepower and hitch category and we will match it, whether the tractor came from us or not.'
     },
     {
         mfg: 'Spartan Mowers', name: 'Spartan', slug: 'spartan-mowers-clanton-al',
-        title: 'Spartan Mowers Dealer in Clanton, AL | Peach Outdoor',
+        title: 'Spartan Mowers for Sale | Authorized Dealer – Clanton, AL',
         h1:    'Spartan Zero-Turn Mowers in Clanton, Alabama',
         desc:  'Authorized Spartan Mowers dealer in Clanton, Alabama. Spartan zero-turn mowers in stock, with parts, service and online financing.',
         blurb: 'Peach Outdoor is an authorized Spartan Mowers dealer in Clanton, Alabama. We stock Spartan zero-turn mowers and handle parts and service in our own shop.'
     },
     {
         mfg: 'Bush Hog', name: 'Bush Hog', slug: 'bush-hog-cutters-clanton-al',
-        title: 'Bush Hog Cutters & Implements | Clanton, AL | Peach Outdoor',
+        title: 'Bush Hog Cutters & Implements for Sale – Clanton, AL',
         h1:    'Bush Hog Rotary Cutters and Implements in Clanton, Alabama',
         desc:  'Bush Hog rotary cutters and implements in stock at Peach Outdoor in Clanton, Alabama. Call 205-280-8838.',
         blurb: 'Bush Hog rotary cutters and implements, in stock in Clanton. Tell us what tractor you are running and we will make sure the cutter is the right size for it.'
@@ -852,6 +855,9 @@ function renderListShell(opts) {
         .lineup { color: var(--text-secondary); font-size: 0.9em; line-height: 1.6;
                   margin: -8px 0 20px; max-width: 880px; }
         .lineup strong { color: var(--text-primary); }
+        .series-guide ul { margin: 0 0 14px 20px; line-height: 1.7; color: var(--text-secondary); }
+        .series-guide li strong { color: var(--text-primary); }
+        .series-guide p { color: var(--text-secondary); line-height: 1.7; max-width: 880px; }
         .jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
         .jump {
             background: var(--charcoal-mid); border: 1px solid var(--charcoal-border);
@@ -1043,6 +1049,50 @@ function renderLineup(brand, entries) {
     return parts.length ? '<p class="lineup">' + parts.join(' &middot; ') + '</p>' : '';
 }
 
+// "<Brand> tractor series in stock" block for brand pages: one line per tractor
+// series with the stock count and the horsepower range read from the model
+// numbers (LS MT225 = 25 hp, Mahindra 2638 = 38 hp, Bad Boy BB4025 = 25 hp).
+// Built from inventory, so it never names a series that is not on the lot.
+function modelHp(model) {
+    const m = String(model || '').match(/(\d{3,4})/);
+    if (!m) return null;
+    const hp = Number(m[1].slice(-2));
+    return hp >= 10 && hp <= 150 ? hp : null;
+}
+
+function seriesUse(maxHp) {
+    if (maxHp <= 26) return 'sub-compact work: mowing, light loader jobs and smaller properties';
+    if (maxHp <= 45) return 'compact work: property upkeep, gardens, loader, box blade and cutter jobs on a few acres';
+    if (maxHp <= 65) return 'larger compact and light utility work: more acreage, hay and heavier implements';
+    return 'utility and farm work: large acreage, hay and the heaviest implements';
+}
+
+function renderSeriesGuide(brand, entries) {
+    const tractors = entries.filter(e => (e.item.Department || '').trim().toUpperCase() === 'TRACTOR');
+    const bySeries = new Map();
+    for (const e of tractors) {
+        const ser = String(e.item.Series || '').trim();
+        if (!ser || ser === '-') continue;
+        if (!bySeries.has(ser)) bySeries.set(ser, []);
+        bySeries.get(ser).push(e);
+    }
+    if (bySeries.size < 2) return '';
+    const label = brand.short || brand.name;
+    const rows = [...bySeries.keys()]
+        .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
+        .map(ser => {
+            const list = bySeries.get(ser);
+            const hps  = list.map(e => modelHp(e.item.Model)).filter(h => h != null);
+            const lo = hps.length ? Math.min(...hps) : null, hi = hps.length ? Math.max(...hps) : null;
+            const hp = hps.length === list.length ? (lo === hi ? lo + ' hp' : lo + '&ndash;' + hi + ' hp') : '';
+            return '<li><strong>' + escapeHtml(label + ' ' + ser + ' Series') + '</strong> &mdash; ' +
+                   list.length + ' in stock' + (hp ? ', ' + hp + '. Suited to ' + seriesUse(hi) : '') + '.</li>';
+        }).join('');
+    const about = brand.about ? '<p>' + escapeHtml(brand.about) + '</p>' : '';
+    return '<section class="brand-block series-guide"><h2>' + escapeHtml(label) + ' tractor series in stock</h2>' +
+           '<ul>' + rows + '</ul>' + about + '</section>';
+}
+
 function buildBrandPage(brand, entries, live, liveBrands) {
     const { jumps, sections } = renderBrandSections(entries, false, true);
     const path   = brandPath(brand);
@@ -1078,7 +1128,7 @@ function buildBrandPage(brand, entries, live, liveBrands) {
         lede, lineup: renderLineup(brand, entries),
         catNav: renderCatNav(live, null).replace('class="here"', 'class=""'),
         brandNav: renderBrandNav(liveBrands, brand.slug),
-        jumps, sections
+        jumps, sections: sections + renderSeriesGuide(brand, entries)
     });
 }
 
