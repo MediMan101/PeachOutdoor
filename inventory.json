@@ -14068,13 +14068,10 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020313_5727fa.jpg",
-        "PrimaryPhotoIsDefault":  true,
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
         "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020313_5727fa.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020511_1ed33c.jpg"
-                      ]
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020511_1ed33c.jpg"
     },
     {
         "InventoryID":  25516,
@@ -14095,13 +14092,10 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020313_5727fa.jpg",
-        "PrimaryPhotoIsDefault":  true,
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
         "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020313_5727fa.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020511_1ed33c.jpg"
-                      ]
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpred/photo_20261130020511_1ed33c.jpg"
     },
     {
         "InventoryID":  543,
