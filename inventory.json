@@ -301,10 +301,16 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031358_8d92a6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031327_a6730a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031551_fdb6d8.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031758_1b6b29.jpg"
+                      ]
     },
     {
         "InventoryID":  24711,
@@ -325,10 +331,16 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031358_8d92a6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031327_a6730a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031551_fdb6d8.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031758_1b6b29.jpg"
+                      ]
     },
     {
         "InventoryID":  24712,
@@ -349,10 +361,16 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031243_613df5.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031358_8d92a6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031327_a6730a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031551_fdb6d8.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/trimmer/088-7505-00/photo_20261130031758_1b6b29.jpg"
+                      ]
     },
     {
         "InventoryID":  24714,
