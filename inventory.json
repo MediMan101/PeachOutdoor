@@ -1,5 +1,34 @@
 [
     {
+        "InventoryID":  23472,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "HANDHELD",
+        "Series":  "SAW",
+        "Model":  "CS300-14",
+        "Description":  "Bad Boy Chainsaw CS300-14 ",
+        "SerialNumber":  "G400749",
+        "Location":  "CLA",
+        "MSRP":  369.99,
+        "Web_Price":  344.99,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$344.99",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  true,
+        "Notes":  "Whether felling trees, pruning branches, or cutting firewood, the Bad Boy Gas Tools Chainsaw delivers unmatched cutting performance, durability, and user satisfaction, making it an essential addition to any outdoor tool collection.",
+        "AboutThisItem":  "This commercial-grade gas-powered Chainsaw offers numerous benefits tailored to meet the needs of forestry professionals, arborists, and homeowners tackling demanding cutting tasks. With a robust engine and precision-engineered components, it delivers exceptional cutting power and efficiency, effortlessly slicing through logs, branches, and timber with ease. Its ergonomic design and anti-vibration technology ensure comfortable handling and reduced operator fatigue, allowing for extended periods of use without discomfort. The Bad Boy Chainsaw also features a durable construction and high-quality materials that ensure long-term reliability and performance, making it a dependable tool for both professional and occasional use.",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
+    },
+    {
         "InventoryID":  21728,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
@@ -594,10 +623,14 @@
         "FeaturedItem":  false,
         "Notes":  "Web Special",
         "AboutThisItem":  "The Bad Boy 80V 10\" Bar and Chain Pole Saw is a safe and easy way to trim high branches and limbs without the use of a ladder. The brushless motor delivers more torque for a professional cutting experience and features more power, longer runtimes, and quiet operation. Includes additional 3\u0027 extension pole for a maximum reach of 11\u0027. The automatic oiler extends the life of your 1/4\" chain and features a translucent oil tank for a clear view of oil level.\r\n\r\n(1) 2 Ah Battery (144Wh)\r\n2A Charger (60 Minute Charge Time)\r\nBrushless Motor\r\n10\" Bar and Chain\r\n8\u0027 3 Piece Aluminum Shaft\r\nUltra Lightweight\r\nPush Button Start\r\nAutomatic Oiler with Fill Indicator\r\nIn Stock",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154044_626e06.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154115_1d9d7d.jpg"
+                      ]
     },
     {
         "InventoryID":  23478,
@@ -618,10 +651,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "The Bad Boy 80V 10\" Bar and Chain Pole Saw is a safe and easy way to trim high branches and limbs without the use of a ladder. The brushless motor delivers more torque for a professional cutting experience and features more power, longer runtimes, and quiet operation. Includes additional 3\u0027 extension pole for a maximum reach of 11\u0027. The automatic oiler extends the life of your 1/4\" chain and features a translucent oil tank for a clear view of oil level.\r\n\r\n(1) 2 Ah Battery (144Wh)\r\n2A Charger (60 Minute Charge Time)\r\nBrushless Motor\r\n10\" Bar and Chain\r\n8\u0027 3 Piece Aluminum Shaft\r\nUltra Lightweight\r\nPush Button Start\r\nAutomatic Oiler with Fill Indicator\r\nIn Stock",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154044_626e06.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154115_1d9d7d.jpg"
+                      ]
     },
     {
         "InventoryID":  23479,
@@ -642,10 +679,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "The Bad Boy 80V 10\" Bar and Chain Pole Saw is a safe and easy way to trim high branches and limbs without the use of a ladder. The brushless motor delivers more torque for a professional cutting experience and features more power, longer runtimes, and quiet operation. Includes additional 3\u0027 extension pole for a maximum reach of 11\u0027. The automatic oiler extends the life of your 1/4\" chain and features a translucent oil tank for a clear view of oil level.\r\n\r\n(1) 2 Ah Battery (144Wh)\r\n2A Charger (60 Minute Charge Time)\r\nBrushless Motor\r\n10\" Bar and Chain\r\n8\u0027 3 Piece Aluminum Shaft\r\nUltra Lightweight\r\nPush Button Start\r\nAutomatic Oiler with Fill Indicator\r\nIn Stock",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154044_626e06.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154115_1d9d7d.jpg"
+                      ]
     },
     {
         "InventoryID":  23480,
@@ -666,10 +707,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "The Bad Boy 80V 10\" Bar and Chain Pole Saw is a safe and easy way to trim high branches and limbs without the use of a ladder. The brushless motor delivers more torque for a professional cutting experience and features more power, longer runtimes, and quiet operation. Includes additional 3\u0027 extension pole for a maximum reach of 11\u0027. The automatic oiler extends the life of your 1/4\" chain and features a translucent oil tank for a clear view of oil level.\r\n\r\n(1) 2 Ah Battery (144Wh)\r\n2A Charger (60 Minute Charge Time)\r\nBrushless Motor\r\n10\" Bar and Chain\r\n8\u0027 3 Piece Aluminum Shaft\r\nUltra Lightweight\r\nPush Button Start\r\nAutomatic Oiler with Fill Indicator\r\nIn Stock",
-        "PrimaryPhotoURL":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776285947/peachoutdoor/defaults/bad/saw/088-7525-00/photo_1.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130153929_d4dd63.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154044_626e06.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/088-7525-00/photo_20261130154115_1d9d7d.jpg"
+                      ]
     },
     {
         "InventoryID":  24701,
@@ -988,32 +1033,6 @@
         "AllPhotos":  "https://res.cloudinary.com/dtidlilrj/image/upload/v1776291043/peachoutdoor/defaults/bad/trimmer/_series/photo_1.jpg"
     },
     {
-        "InventoryID":  23472,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "HANDHELD",
-        "Series":  "SAW",
-        "Model":  "CS300-14",
-        "Description":  "Bad Boy Chainsaw CS300-14 ",
-        "SerialNumber":  "G400749",
-        "Location":  "CLA",
-        "MSRP":  369.99,
-        "Web_Price":  359.99,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$359.99",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  27307,
         "Manufacturer":  "Bad Boy",
         "Department":  "HANDHELD",
@@ -1032,12 +1051,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27308,
@@ -1058,12 +1080,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27309,
@@ -1084,12 +1109,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27310,
@@ -1110,12 +1138,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27311,
@@ -1136,12 +1167,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27312,
@@ -1162,12 +1196,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27313,
@@ -1188,12 +1225,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27314,
@@ -1214,12 +1254,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27315,
@@ -1240,12 +1283,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153159_d59d70.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153234_fe0b66.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153327_efb801.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs300-14/photo_20261130153356_c22db6.jpg"
+                      ]
     },
     {
         "InventoryID":  27321,
@@ -1266,12 +1312,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153700_0db257.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153738_d72fc6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153821_a7e572.jpg"
+                      ]
     },
     {
         "InventoryID":  27322,
@@ -1292,12 +1341,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153700_0db257.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153738_d72fc6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153821_a7e572.jpg"
+                      ]
     },
     {
         "InventoryID":  27323,
@@ -1318,12 +1370,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153700_0db257.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153738_d72fc6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153821_a7e572.jpg"
+                      ]
     },
     {
         "InventoryID":  27324,
@@ -1344,12 +1399,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153622_a1edc3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153700_0db257.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153738_d72fc6.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/saw/cs80b140a18/photo_20261130153821_a7e572.jpg"
+                      ]
     },
     {
         "InventoryID":  24723,
@@ -11849,12 +11907,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hilb/photo_20261130143424_ebb124.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "3026",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hilb/photo_20261130143424_ebb124.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hilb/photo_20261130143644_ea6bf8.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hilb/photo_20261130143720_fb7dc0.jpg"
+                      ]
     },
     {
         "InventoryID":  23450,
@@ -12273,12 +12333,14 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143943_d8a0bd.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130144006_b58495.jpg"
+                      ]
     },
     {
         "InventoryID":  23294,
@@ -12299,76 +12361,13 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  23454,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035CHIL",
-        "Description":  "BAD BOY 40 SERIES CAB, HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400C LOADER",
-        "SerialNumber":  "TFLR00024",
-        "Location":  "CLA",
-        "MSRP":  45832,
-        "Web_Price":  33610,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$33,610.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130533.jpg",
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130533.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130546.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130559.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130612.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130631.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  23455,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035CHIL",
-        "Description":  "BAD BOY 40 SERIES CAB, HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400C LOADER",
-        "SerialNumber":  "TFLR00052",
-        "Location":  "CLA",
-        "MSRP":  45832,
-        "Web_Price":  33610,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$33,610.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091851.jpg",
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124840.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091851.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091903.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124904.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124913.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091916.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091929.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124938.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124949.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091938.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143943_d8a0bd.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130144006_b58495.jpg"
                       ]
     },
     {
@@ -12438,6 +12437,71 @@
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161440.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161449.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161458.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  23454,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035CHIL",
+        "Description":  "BAD BOY 40 SERIES CAB, HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400C LOADER",
+        "SerialNumber":  "TFLR00024",
+        "Location":  "CLA",
+        "MSRP":  45832,
+        "Web_Price":  33610,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$33,610.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "See Dealer for Details.",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130533.jpg",
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "4035",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130533.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130546.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130559.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130612.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23454_TFLR00024/photo_130631.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  23455,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035CHIL",
+        "Description":  "BAD BOY 40 SERIES CAB, HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400C LOADER",
+        "SerialNumber":  "TFLR00052",
+        "Location":  "CLA",
+        "MSRP":  45832,
+        "Web_Price":  33610,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$33,610.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "See Dealer for Details.",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091851.jpg",
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "4035",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124840.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091851.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091903.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124904.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124913.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091916.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091929.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124938.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_124949.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/23455_TFLR00052/photo_091938.jpg"
                       ]
     },
     {
@@ -12517,12 +12581,67 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  25540,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035HIL",
+        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER",
+        "SerialNumber":  "TFLP00529",
+        "Location":  "CLA",
+        "MSRP":  36560,
+        "Web_Price":  26810,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$26,810.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "See Dealer for Details.",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "4035",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  25541,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035HIL",
+        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER",
+        "SerialNumber":  "TFLP00566",
+        "Location":  "CLA",
+        "MSRP":  36560,
+        "Web_Price":  26810,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$26,810.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "See Dealer for Details.",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "4035",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
     },
     {
         "InventoryID":  25503,
@@ -12555,58 +12674,6 @@
                       ]
     },
     {
-        "InventoryID":  25540,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035HIL",
-        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER",
-        "SerialNumber":  "TFLP00529",
-        "Location":  "CLA",
-        "MSRP":  36560,
-        "Web_Price":  26810,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$26,810.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  25541,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035HIL",
-        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER",
-        "SerialNumber":  "TFLP00566",
-        "Location":  "CLA",
-        "MSRP":  36560,
-        "Web_Price":  26810,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$26,810.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  27378,
         "Manufacturer":  "Bad Boy",
         "Department":  "TRACTOR",
@@ -12625,12 +12692,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
     },
     {
         "InventoryID":  27379,
@@ -12651,12 +12719,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
     },
     {
         "InventoryID":  27415,
@@ -12677,12 +12746,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
+                      ]
     },
     {
         "InventoryID":  25628,
@@ -12703,41 +12773,12 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  25533,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035HILB",
-        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER AND BBH400 BACKHOE",
-        "SerialNumber":  "TFLP00553",
-        "Location":  "CLA",
-        "MSRP":  45628,
-        "Web_Price":  33460,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$33,460.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154448.jpg",
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4035",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154448.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154502.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154607.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154620.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154630.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144427_4ef46a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035hil/photo_20261130144445_3852c3.jpg"
                       ]
     },
     {
@@ -12819,6 +12860,36 @@
                       }
     },
     {
+        "InventoryID":  25533,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035HILB",
+        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER AND BBH400 BACKHOE",
+        "SerialNumber":  "TFLP00553",
+        "Location":  "CLA",
+        "MSRP":  45628,
+        "Web_Price":  33460,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$33,460.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "See Dealer for Details.",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154448.jpg",
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "4035",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154448.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154502.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154607.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154620.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25533_TFLP00553/photo_154630.jpg"
+                      ]
+    },
+    {
         "InventoryID":  27412,
         "Manufacturer":  "Bad Boy",
         "Department":  "TRACTOR",
@@ -12837,12 +12908,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "5045",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg"
+                      ]
     },
     {
         "InventoryID":  27413,
@@ -12863,12 +12935,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "5045",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg"
+                      ]
     },
     {
         "InventoryID":  24857,
@@ -21414,15 +21487,15 @@
                       }
     },
     {
-        "InventoryID":  23487,
+        "InventoryID":  23321,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT226HC",
-        "Description":  "LS TRACTOR MT226HC CAB 4WD",
-        "SerialNumber":  "KLJ24392CSJ000796",
+        "Description":  "LS TRACTOR MT226HC HST CABIN 4WD",
+        "SerialNumber":  "KLJ24392VSJ000878",
         "Location":  "CLA",
-        "MSRP":  36450,
+        "MSRP":  35033,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -21440,15 +21513,15 @@
                       }
     },
     {
-        "InventoryID":  23321,
+        "InventoryID":  23487,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT226HC",
-        "Description":  "LS TRACTOR MT226HC HST CABIN 4WD",
-        "SerialNumber":  "KLJ24392VSJ000878",
+        "Description":  "LS TRACTOR MT226HC CAB 4WD",
+        "SerialNumber":  "KLJ24392CSJ000796",
         "Location":  "CLA",
-        "MSRP":  35033,
+        "MSRP":  36450,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -21492,15 +21565,15 @@
                       }
     },
     {
-        "InventoryID":  25105,
+        "InventoryID":  25070,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT226HE",
         "Description":  "LS TRACTOR MT226HE HST 4WD",
-        "SerialNumber":  "KLJ24361ASJ003129",
+        "SerialNumber":  "KLJ24361TSJ003087",
         "Location":  "CLA",
-        "MSRP":  22430,
+        "MSRP":  25020.8,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -21518,15 +21591,15 @@
                       }
     },
     {
-        "InventoryID":  25070,
+        "InventoryID":  25105,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT226HE",
         "Description":  "LS TRACTOR MT226HE HST 4WD",
-        "SerialNumber":  "KLJ24361TSJ003087",
+        "SerialNumber":  "KLJ24361ASJ003129",
         "Location":  "CLA",
-        "MSRP":  25020.8,
+        "MSRP":  22430,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -21785,13 +21858,13 @@
                       }
     },
     {
-        "InventoryID":  27167,
+        "InventoryID":  27106,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT232E",
         "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401CTJ001659",
+        "SerialNumber":  "KLJ24401CSJ001417",
         "Location":  "CLA",
         "MSRP":  27863.6,
         "Web_Price":  null,
@@ -21811,13 +21884,39 @@
                       }
     },
     {
-        "InventoryID":  27169,
+        "InventoryID":  27094,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT232E",
         "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401KTJ001651",
+        "SerialNumber":  "KLJ24401KTJ001648",
+        "Location":  "CLA",
+        "MSRP":  27863.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "MT232E",
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27096,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232E",
+        "Description":  "LS TRACTOR MT232E GEAR 4WD",
+        "SerialNumber":  "KLJ24401VTJ001654",
         "Location":  "CLA",
         "MSRP":  27863.6,
         "Web_Price":  null,
@@ -21915,13 +22014,13 @@
                       }
     },
     {
-        "InventoryID":  27106,
+        "InventoryID":  27167,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT232E",
         "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401CSJ001417",
+        "SerialNumber":  "KLJ24401CTJ001659",
         "Location":  "CLA",
         "MSRP":  27863.6,
         "Web_Price":  null,
@@ -21941,39 +22040,13 @@
                       }
     },
     {
-        "InventoryID":  27094,
+        "InventoryID":  27169,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT232E",
         "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401KTJ001648",
-        "Location":  "CLA",
-        "MSRP":  27863.6,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "MT232E",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27096,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT232E",
-        "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401VTJ001654",
+        "SerialNumber":  "KLJ24401KTJ001651",
         "Location":  "CLA",
         "MSRP":  27863.6,
         "Web_Price":  null,
@@ -22235,136 +22308,6 @@
                       ]
     },
     {
-        "InventoryID":  27098,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381JTJ001665",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27145,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381TTJ001757",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27115,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381TTJ001810",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27117,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381KTJ001776",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27129,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381CTJ001814",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  27171,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22502,6 +22445,136 @@
         "Model":  "MT242E",
         "Description":  "LS TRACTOR MT242E GEAR 4WD",
         "SerialNumber":  "KLJ24381ETJ001674",
+        "Location":  "CLA",
+        "MSRP":  30288.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27145,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242E",
+        "Description":  "LS TRACTOR MT242E GEAR 4WD",
+        "SerialNumber":  "KLJ24381TTJ001757",
+        "Location":  "CLA",
+        "MSRP":  30288.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27098,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242E",
+        "Description":  "LS TRACTOR MT242E GEAR 4WD",
+        "SerialNumber":  "KLJ24381JTJ001665",
+        "Location":  "CLA",
+        "MSRP":  30288.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27115,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242E",
+        "Description":  "LS TRACTOR MT242E GEAR 4WD",
+        "SerialNumber":  "KLJ24381TTJ001810",
+        "Location":  "CLA",
+        "MSRP":  30288.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27117,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242E",
+        "Description":  "LS TRACTOR MT242E GEAR 4WD",
+        "SerialNumber":  "KLJ24381KTJ001776",
+        "Location":  "CLA",
+        "MSRP":  30288.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27129,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242E",
+        "Description":  "LS TRACTOR MT242E GEAR 4WD",
+        "SerialNumber":  "KLJ24381CTJ001814",
         "Location":  "CLA",
         "MSRP":  30288.8,
         "Web_Price":  null,
@@ -22706,32 +22779,6 @@
                       }
     },
     {
-        "InventoryID":  25161,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT3",
-        "Model":  "MT342H",
-        "Description":  "LS TRACTOR MT342H HST 4WD",
-        "SerialNumber":  "KLJ23551HTJ002762",
-        "Location":  "CLA",
-        "MSRP":  38161.2,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  25058,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22784,15 +22831,15 @@
                       }
     },
     {
-        "InventoryID":  25131,
+        "InventoryID":  25109,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT3",
         "Model":  "MT342H",
         "Description":  "LS TRACTOR MT342H HST 4WD",
-        "SerialNumber":  "KLJ23551ETJ002827",
+        "SerialNumber":  "KLJ23551HTJ002826",
         "Location":  "CLA",
-        "MSRP":  38161.2,
+        "MSRP":  34380,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -22810,15 +22857,15 @@
                       }
     },
     {
-        "InventoryID":  25109,
+        "InventoryID":  25131,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT3",
         "Model":  "MT342H",
         "Description":  "LS TRACTOR MT342H HST 4WD",
-        "SerialNumber":  "KLJ23551HTJ002826",
+        "SerialNumber":  "KLJ23551ETJ002827",
         "Location":  "CLA",
-        "MSRP":  34380,
+        "MSRP":  38161.2,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -22862,13 +22909,13 @@
                       }
     },
     {
-        "InventoryID":  25296,
+        "InventoryID":  25161,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT3",
         "Model":  "MT342H",
         "Description":  "LS TRACTOR MT342H HST 4WD",
-        "SerialNumber":  "KLJ23551ATJ002824",
+        "SerialNumber":  "KLJ23551HTJ002762",
         "Location":  "CLA",
         "MSRP":  38161.2,
         "Web_Price":  null,
@@ -22895,6 +22942,32 @@
         "Model":  "MT342H",
         "Description":  "LS TRACTOR MT342H HST 4WD",
         "SerialNumber":  "KLJ23551VTJ002823",
+        "Location":  "CLA",
+        "MSRP":  38161.2,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  25296,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT3",
+        "Model":  "MT342H",
+        "Description":  "LS TRACTOR MT342H HST 4WD",
+        "SerialNumber":  "KLJ23551ATJ002824",
         "Location":  "CLA",
         "MSRP":  38161.2,
         "Web_Price":  null,
@@ -22996,6 +23069,32 @@
                       }
     },
     {
+        "InventoryID":  25311,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT3",
+        "Model":  "MT345E",
+        "Description":  "LS TRACTOR MT345E 4WD",
+        "SerialNumber":  "2323001246",
+        "Location":  "CLA",
+        "MSRP":  33410.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
         "InventoryID":  25302,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -23023,32 +23122,6 @@
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/25302_2323001274/photo_130822.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/25302_2323001274/photo_130848.jpg"
                       ]
-    },
-    {
-        "InventoryID":  25311,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT3",
-        "Model":  "MT345E",
-        "Description":  "LS TRACTOR MT345E 4WD",
-        "SerialNumber":  "2323001246",
-        "Location":  "CLA",
-        "MSRP":  33410.4,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
     },
     {
         "InventoryID":  24653,
@@ -23687,35 +23760,6 @@
                       }
     },
     {
-        "InventoryID":  25084,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "XJ",
-        "Model":  "XJ2025H",
-        "Description":  "LS- XJ2025 Hydro-stat, w/ Ind Tire and Loader",
-        "SerialNumber":  "KLJ23381ESJ003992",
-        "Location":  "CLA",
-        "MSRP":  18690,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154923.jpg",
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "XJ2025H",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154923.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154935.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154955.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_155003.jpg"
-                      ]
-    },
-    {
         "InventoryID":  25155,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -23774,6 +23818,35 @@
         "AllPhotos":  {
 
                       }
+    },
+    {
+        "InventoryID":  25084,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "XJ",
+        "Model":  "XJ2025H",
+        "Description":  "LS- XJ2025 Hydro-stat, w/ Ind Tire and Loader",
+        "SerialNumber":  "KLJ23381ESJ003992",
+        "Location":  "CLA",
+        "MSRP":  18690,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154923.jpg",
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "XJ2025H",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154923.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154935.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_154955.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/25084_KLJ23381ESJ003992/photo_155003.jpg"
+                      ]
     },
     {
         "InventoryID":  25066,
@@ -24011,32 +24084,6 @@
         "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1100/_series/photo_1_20261106124452.jpg"
     },
     {
-        "InventoryID":  27420,
-        "Manufacturer":  "Mahindra USA",
-        "Department":  "TRACTOR",
-        "Series":  "1600",
-        "Model":  "16264FHRFIL",
-        "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
-        "SerialNumber":  "26H240940608",
-        "Location":  "CLA",
-        "MSRP":  24971,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "1626 HST",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  27183,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
@@ -24070,6 +24117,32 @@
         "Model":  "16264FHRFIL",
         "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
         "SerialNumber":  "26H260341721",
+        "Location":  "CLA",
+        "MSRP":  24971,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "1626 HST",
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27420,
+        "Manufacturer":  "Mahindra USA",
+        "Department":  "TRACTOR",
+        "Series":  "1600",
+        "Model":  "16264FHRFIL",
+        "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
+        "SerialNumber":  "26H240940608",
         "Location":  "CLA",
         "MSRP":  24971,
         "Web_Price":  null,
@@ -24547,13 +24620,13 @@
                       }
     },
     {
-        "InventoryID":  25446,
+        "InventoryID":  25409,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
         "Series":  "4500",
         "Model":  "45404FGIL",
         "Description":  "Mahindra 4540 4wd Gear Industrial Tire w/Loader",
-        "SerialNumber":  "MRCNY14902",
+        "SerialNumber":  "MRCNY14904",
         "Location":  "CLA",
         "MSRP":  28447,
         "Web_Price":  null,
@@ -24573,13 +24646,13 @@
                       }
     },
     {
-        "InventoryID":  25409,
+        "InventoryID":  25446,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
         "Series":  "4500",
         "Model":  "45404FGIL",
         "Description":  "Mahindra 4540 4wd Gear Industrial Tire w/Loader",
-        "SerialNumber":  "MRCNY14904",
+        "SerialNumber":  "MRCNY14902",
         "Location":  "CLA",
         "MSRP":  28447,
         "Web_Price":  null,
@@ -25795,6 +25868,32 @@
                       }
     },
     {
+        "InventoryID":  25239,
+        "Manufacturer":  "Taylor Pittsburgh",
+        "Department":  "IMP",
+        "Series":  "CUTTER",
+        "Model":  "233-L-60-40-SC-FH-RX",
+        "Description":  "TP 60\" Flex Hitch Cutter",
+        "SerialNumber":  "1002050174",
+        "Location":  "CLA",
+        "MSRP":  2053.8,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
         "InventoryID":  25244,
         "Manufacturer":  "Taylor Pittsburgh",
         "Department":  "IMP",
@@ -26114,32 +26213,6 @@
         "Model":  "233-L-60-40-SC-FH-RX",
         "Description":  "TP 60\" Flex Hitch Cutter",
         "SerialNumber":  "1002051311",
-        "Location":  "CLA",
-        "MSRP":  2053.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  25239,
-        "Manufacturer":  "Taylor Pittsburgh",
-        "Department":  "IMP",
-        "Series":  "CUTTER",
-        "Model":  "233-L-60-40-SC-FH-RX",
-        "Description":  "TP 60\" Flex Hitch Cutter",
-        "SerialNumber":  "1002050174",
         "Location":  "CLA",
         "MSRP":  2053.8,
         "Web_Price":  null,
