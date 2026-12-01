@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Package Deals | Peach Outdoor, Clanton AL</title>
+    <meta name="description" content="Package deals from Peach Outdoor in Clanton, AL: a tractor or mower with its attachments and trailer, priced as one bundle.">
+    <link rel="canonical" href="https://peachoutdoor.com/packages.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Package Deals | Peach Outdoor">
+    <meta property="og:url" content="https://peachoutdoor.com/packages.html">
+    <meta property="og:image" content="https://peachoutdoor.com/PeachOutdoorLogo.png">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f2f2f2; color: #1a1a1a; }
+        .top-bar { background: #1a1a1a; color: #fff; padding: 12px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        .top-bar a { color: #fff; text-decoration: none; font-weight: 600; margin-left: 18px; }
+        .top-bar a:hover { color: #52b788; }
+        .top-bar .brand { font-size: 18px; margin-left: 0; }
+        .hero { background: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%); color: #fff; padding: 40px 32px; text-align: center; }
+        .hero h1 { font-size: 34px; margin-bottom: 8px; }
+        .hero p { font-size: 17px; opacity: 0.92; }
+        .wrap { max-width: 1200px; margin: 0 auto; padding: 32px 20px 56px; }
+        .status { text-align: center; color: #555; padding: 40px 0; font-size: 16px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
+        .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+        .card.featured { outline: 3px solid #52b788; }
+        .photo { width: 100%; aspect-ratio: 4 / 3; background: #e6e6e6; display: flex; align-items: center; justify-content: center; }
+        .photo img { width: 100%; height: 100%; object-fit: cover; }
+        .photo span { color: #888; font-size: 14px; }
+        .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+        .badge { display: inline-block; align-self: flex-start; background: #52b788; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+        .name { font-size: 21px; font-weight: 700; }
+        .headline { color: #2d6a4f; font-weight: 600; }
+        .prices { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+        .price { font-size: 30px; font-weight: 800; color: #1a1a1a; }
+        .was { color: #777; text-decoration: line-through; font-size: 16px; }
+        .save { color: #2d6a4f; font-weight: 700; }
+        .items { list-style: none; border-top: 1px solid #eee; padding-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+        .items li { font-size: 15px; line-height: 1.35; }
+        .items .role { display: inline-block; min-width: 92px; color: #777; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+        .note { font-size: 13px; color: #8a5a00; background: #fff6e0; border-radius: 6px; padding: 8px 10px; }
+        .cta { margin-top: auto; display: inline-block; text-align: center; background: #2d6a4f; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 6px; }
+        .cta:hover { background: #1b4332; }
+        .ref { font-size: 13px; color: #777; }
+        .fine { text-align: center; color: #666; font-size: 13px; margin-top: 28px; }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <a class="brand" href="index.html">Peach Outdoor</a>
+        <nav>
+            <a href="inventory.html">Inventory</a>
+            <a href="packages.html">Packages</a>
+            <a href="financing.html">Financing</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Package Deals</h1>
+        <p>Tractors, mowers and attachments bundled together at one price. Call or stop in to lock in a package.</p>
+    </section>
+
+    <main class="wrap">
+        <div id="status" class="status">Loading package deals...</div>
+        <div id="packages" class="grid" hidden></div>
+        <p class="fine">Packages are subject to availability. Prices are before sales tax. If a unit in a package has sold, we will help you find the closest equivalent.</p>
+    </main>
+
+    <script>
+        (function () {
+            var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+            var statusEl = document.getElementById('status');
+            var gridEl = document.getElementById('packages');
+
+            function el(tag, className, text) {
+                var node = document.createElement(tag);
+                if (className) node.className = className;
+                if (text !== undefined && text !== null && text !== '') node.textContent = text;
+                return node;
+            }
+
+            function itemLine(item) {
+                var li = el('li');
+                li.appendChild(el('span', 'role', item.Role || ''));
+                var title = [item.Manufacturer, item.Model, item.Description].filter(Boolean).join(' ');
+                li.appendChild(document.createTextNode(title));
+                if (item.Available === false) li.appendChild(el('span', 'ref', ' (sold; we will substitute)'));
+                return li;
+            }
+
+            function card(p) {
+                var c = el('article', 'card' + (p.Featured ? ' featured' : ''));
+                var photo = el('div', 'photo');
+                if (p.PhotoURLs && p.PhotoURLs.length) {
+                    var img = el('img');
+                    img.src = p.PhotoURLs[0];
+                    img.alt = p.Name || 'Package deal';
+                    img.loading = 'lazy';
+                    photo.appendChild(img);
+                } else {
+                    photo.appendChild(el('span', '', 'Photo coming soon'));
+                }
+                c.appendChild(photo);
+
+                var body = el('div', 'body');
+                if (p.Featured) body.appendChild(el('span', 'badge', 'Featured'));
+                body.appendChild(el('h2', 'name', p.Name));
+                if (p.Headline) body.appendChild(el('p', 'headline', p.Headline));
+
+                var prices = el('div', 'prices');
+                if (p.Price !== null && p.Price !== undefined) prices.appendChild(el('span', 'price', money.format(p.Price)));
+                if (p.MSRP_Total) prices.appendChild(el('span', 'was', money.format(p.MSRP_Total)));
+                if (p.Savings && p.Savings > 0) prices.appendChild(el('span', 'save', 'You save ' + money.format(p.Savings)));
+                body.appendChild(prices);
+
+                if (p.Description) body.appendChild(el('p', '', p.Description));
+
+                var list = el('ul', 'items');
+                (p.Items || []).forEach(function (item) { list.appendChild(itemLine(item)); });
+                body.appendChild(list);
+
+                if ((p.AvailableCount || 0) < (p.ItemCount || 0)) {
+                    body.appendChild(el('div', 'note', 'Part of this package has sold. Call us about the current version of this deal.'));
+                }
+
+                var cta = el('a', 'cta', 'Ask about this package');
+                cta.href = 'contact.html';
+                body.appendChild(cta);
+                if (p.AdNumber) body.appendChild(el('div', 'ref', 'Package #' + p.AdNumber));
+
+                c.appendChild(body);
+                return c;
+            }
+
+            fetch('packages.json', { cache: 'no-cache' })
+                .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+                .then(function (list) {
+                    if (!list || list.length === 0) {
+                        statusEl.textContent = 'No package deals are posted right now. Check back soon, or call us about a custom bundle.';
+                        return;
+                    }
+                    list.forEach(function (p) { gridEl.appendChild(card(p)); });
+                    statusEl.hidden = true;
+                    gridEl.hidden = false;
+                })
+                .catch(function () {
+                    statusEl.textContent = 'Package deals could not be loaded right now. Please try again shortly.';
+                });
+        })();
+    </script>
+</body>
+</html>
