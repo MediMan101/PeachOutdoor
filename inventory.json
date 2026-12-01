@@ -4831,33 +4831,6 @@
                       }
     },
     {
-        "InventoryID":  23112,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "IMP",
-        "Series":  "BBBB",
-        "Model":  "BBBB72",
-        "Description":  "BAD BOY 72\" Box Blade Black",
-        "SerialNumber":  "BBBB72BK12250004",
-        "Location":  "CLA",
-        "MSRP":  1545,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  23116,
         "Manufacturer":  "Bad Boy",
         "Department":  "IMP",
