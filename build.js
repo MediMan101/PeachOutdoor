@@ -488,7 +488,6 @@ function rewriteRelativePaths(html) {
         .replace(/href="index\.html"/g,             'href="/index.html"')
         .replace(/href="inventory\.html"/g,         'href="/inventory.html"')
         .replace(/src="PeachOutdoorLogo\.png"/g,    'src="/PeachOutdoorLogo.png"')
-        .replace(/src="PeachOutdoorWoodenSign\.png"/g, 'src="/PeachOutdoorWoodenSign.png"')
         .replace(/fetch\('inventory\.json'\)/g,     "fetch('/inventory.json')")
         .replace(/fetch\('specs\.json'\)/g,         "fetch('/specs.json')")
         .replace(/window\.location\.href = 'index\.html'/g,    "window.location.href = '/index.html'")
