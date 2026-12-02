@@ -37,7 +37,9 @@ const INVENTORY_PATH = path.join(ROOT, 'inventory.json');
 const SPECS_PATH     = path.join(ROOT, 'specs.json');
 const TEMPLATE_PATH  = path.join(ROOT, 'item-details.html');
 const OUTPUT_DIR     = path.join(ROOT, 'inventory');
-const SITEMAP_PATH   = path.join(ROOT, 'sitemap.xml');
+// Served as /sitemap-site.xml. /sitemap.xml is now a live sitemap index from
+// netlify/functions/sitemap-index.mjs, so it is not written here any more.
+const SITEMAP_PATH   = path.join(ROOT, 'sitemap-site.xml');
 const ROBOTS_PATH    = path.join(ROOT, 'robots.txt');
 const SITE_URL       = 'https://peachoutdoor.com';
 
@@ -1468,7 +1470,7 @@ function main() {
     console.log('[build] Reviews page: ' + buildReviewsPage() + ' published review(s).');
 
     fs.writeFileSync(SITEMAP_PATH, buildSitemap(entries, live, liveBrands), 'utf8');
-    console.log('[build] Wrote sitemap.xml');
+    console.log('[build] Wrote sitemap-site.xml');
 
     fs.writeFileSync(ROBOTS_PATH, buildRobots(), 'utf8');
     console.log('[build] Wrote robots.txt');
