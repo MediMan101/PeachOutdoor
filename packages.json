@@ -1,0 +1,100 @@
+[
+    {
+        "PackageID":  2,
+        "AdNumber":  16909,
+        "Slug":  "ls-mt226e-16909",
+        "Name":  "LS MT226E",
+        "Headline":  "LS Tractor MT226E Package Deal",
+        "Description":  "The #1 Selling Package Deal Peach Outdoor Offers.  0% for 120mo on LS items.",
+        "Location":  "CLA",
+        "Featured":  true,
+        "Price":  33514.02,
+        "MSRP_Total":  38488.02,
+        "Savings":  4974,
+        "ItemCount":  6,
+        "AvailableCount":  6,
+        "PhotoURLs":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/2/photo_20261202012615399_6c329f.jpg"
+                      ],
+        "Items":  [
+                      {
+                          "InventoryID":  23433,
+                          "Role":  "Other",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "MTA",
+                          "Series":  "OPTIONS",
+                          "Model":  "3RDF",
+                          "Description":  "3rd Function Kit Full",
+                          "MSRP":  2300,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  25335,
+                          "Role":  "Implement",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "BAD",
+                          "Series":  "BBBB",
+                          "Model":  "BBBB60",
+                          "Description":  "BAD BOY 60\" Box Blade",
+                          "MSRP":  1174,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  25907,
+                          "Role":  "Tractor",
+                          "IsPrimary":  true,
+                          "Manufacturer":  "LS",
+                          "Series":  "MT2",
+                          "Model":  "MT226E",
+                          "Description":  "LS TRACTOR MT226E GEAR 4WD",
+                          "MSRP":  23600.4,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  25908,
+                          "Role":  "Loader",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "LS",
+                          "Series":  "LL",
+                          "Model":  "LL3002",
+                          "Description":  "LS LOADER LL3002",
+                          "MSRP":  4830,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  27209,
+                          "Role":  "Implement",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "IC",
+                          "Series":  "GRAPPLE",
+                          "Model":  "SERG48",
+                          "Description":  "IRONCRAFT 48\" Economy Single Cylinder Root Grapple",
+                          "MSRP":  1588.62,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  27427,
+                          "Role":  "Trailer",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "G2",
+                          "Series":  "7K",
+                          "Model":  "82x22 3500CH",
+                          "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+                          "MSRP":  4995,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      }
+                  ]
+    }
+]
