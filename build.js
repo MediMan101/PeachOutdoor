@@ -378,10 +378,10 @@ function renderItemBody(item, specs) {
             '<div class="gallery-col">' + renderGallery(photos, photoAltFor(item)) + '</div>' +
             '<div class="info-col"><div class="info-panel">' +
                 '<div class="item-manufacturer">' + escapeHtml(item.Manufacturer || '') + '</div>' +
+                '<div class="item-title">' + escapeHtml(item.Model || 'Model N/A') + '</div>' +
                 (item.Description
                     ? '<h1 class="item-description-title">' + escapeHtml(item.Description) + '</h1>'
                     : '') +
-                '<div class="item-title">' + escapeHtml(item.Model || 'Model N/A') + '</div>' +
                 (item.Series ? '<div class="item-series">' + escapeHtml(item.Series) + ' Series</div>' : '') +
                 '<div class="item-serial">S/N: ' + escapeHtml(item.SerialNumber || 'N/A') + '</div>' +
                 '<div class="price-row">' + priceHtml +

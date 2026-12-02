@@ -564,7 +564,11 @@
         var type = event && event.data && event.data.type;
         if (typeof gtag !== 'function') return;
         if (type === 'EVENT_WIDGET_OPENED') {
-            gtag('event', 'kenect_widget_opened', { event_category: 'KenectWidget' });
+            gtag('event', 'kenect_widget_opened', {
+                event_category: 'KenectWidget',
+                page_title: document.title,
+                page_url: window.location.href
+            });
         } else if (type === 'EVENT_SEND_MESSAGE') {
             gtag('event', 'kenect_message_sent', { event_category: 'KenectWidget' });
         }

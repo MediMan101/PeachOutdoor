@@ -247,11 +247,11 @@
         }
 
         .item-title {
-            font-size: 0.92em;
-            font-weight: 600;
+            font-size: 1.5em;
+            font-weight: 700;
             line-height: 1.2;
-            color: var(--text-secondary);
-            margin-bottom: 4px;
+            color: var(--text-primary);
+            margin-bottom: 8px;
         }
 
         .item-series {
@@ -1007,8 +1007,8 @@
                     '<div class="gallery-col">' + renderGallery(photos, photoAltFor(itemData)) + '</div>' +
                     '<div class="info-col"><div class="info-panel">' +
                         '<div class="item-manufacturer">' + (itemData.Manufacturer || '') + '</div>' +
-                        (itemData.Description ? '<h1 class="item-description-title">' + itemData.Description + '</h1>' : '') +
                         '<div class="item-title">' + (itemData.Model || 'Model N/A') + '</div>' +
+                        (itemData.Description ? '<h1 class="item-description-title">' + itemData.Description + '</h1>' : '') +
                         (itemData.Series ? '<div class="item-series">' + itemData.Series + ' Series</div>' : '') +
                         '<div class="item-serial">S/N: ' + (itemData.SerialNumber || 'N/A') + '</div>' +
                         '<div class="price-row">' + priceHtml +
@@ -1426,7 +1426,11 @@
         var type = event && event.data && event.data.type;
         if (typeof gtag !== 'function') return;
         if (type === 'EVENT_WIDGET_OPENED') {
-            gtag('event', 'kenect_widget_opened', { event_category: 'KenectWidget' });
+            gtag('event', 'kenect_widget_opened', {
+                event_category: 'KenectWidget',
+                page_title: document.title,
+                page_url: window.location.href
+            });
         } else if (type === 'EVENT_SEND_MESSAGE') {
             gtag('event', 'kenect_message_sent', { event_category: 'KenectWidget' });
         }
