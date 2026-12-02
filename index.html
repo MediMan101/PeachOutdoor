@@ -500,7 +500,7 @@
         .nav-links a {
             color: #ffffff;
             text-decoration: none;
-            font-size: 1.15em;
+            font-size: 15.2px;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.06em;
@@ -1209,8 +1209,8 @@
             /* ── HEADER ── */
             /* Stack logo on top row, brand carousel on second row */
             .site-header {
-                padding: 10px 12px 0 12px;
-                height: auto;
+                padding: 6px 12px 0 12px;
+                height: 110px;  /* fixed so the menu bar (top: 110px) sits directly under it */
                 flex-direction: column;
                 align-items: center;
                 gap: 0;
@@ -1219,7 +1219,7 @@
 
             /* Logo row */
             .logo img {
-                height: 69px;
+                height: 52px;
             }
 
             /* Hide phone/address blocks — no room */
@@ -1234,7 +1234,7 @@
                 gap: 10px;
                 align-items: center;
                 border-top: 1px solid #eeeeee;
-                margin-top: 8px;
+                margin-top: 4px;
             }
 
             /* Brand carousel: remove absolute, takes the left side of the row */
@@ -1244,7 +1244,7 @@
                 flex: 1 1 auto;
                 min-width: 0;
                 width: auto;
-                height: 52px;        /* explicit height so slides (position:absolute; height:100%) render */
+                height: 40px;        /* explicit height so slides (position:absolute; height:100%) render */
                 border-left: none;
                 overflow: hidden;    /* clip slides that are fading out */
             }
@@ -1266,7 +1266,7 @@
                 align-items: center;
                 justify-content: center;
                 flex: 0 0 auto;
-                padding: 6px 14px;
+                padding: 3px 10px;
                 background: #cc0000;
                 color: #ffffff;
                 border-radius: 6px;
@@ -1287,7 +1287,7 @@
             }
 
             .mobile-finance-link .mfl-main {
-                font-size: 0.95em;
+                font-size: 0.85em;
                 font-weight: 800;
             }
 
@@ -1389,24 +1389,42 @@
                 display: flex;
                 align-items: center;
                 justify-content: space-between;
-                padding: 8px 14px;
+                gap: 8px;
+                padding: 8px 10px;
                 background: #ff6b35;
+                white-space: nowrap;  /* Hot Deals, Packages and View All stay on one line */
             }
 
             .mobile-strip-header span {
                 color: #fff;
-                font-size: 0.8em;
+                font-size: 0.72em;
                 font-weight: 800;
                 text-transform: uppercase;
-                letter-spacing: 0.1em;
+                letter-spacing: 0.02em;
+            }
+
+            /* Hot Deals title and the Packages link sit together on the left */
+            .mobile-strip-titles {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .mobile-strip-packages {
+                color: #fff;
+                font-size: 0.72em;
+                font-weight: 800;
+                text-transform: uppercase;
+                text-decoration: none;
+                letter-spacing: 0.02em;
             }
 
             .mobile-strip-viewall {
                 color: #fff;
-                font-size: 0.75em;
+                font-size: 0.7em;
                 font-weight: 700;
                 text-decoration: none;
-                letter-spacing: 0.08em;
+                letter-spacing: 0.02em;
                 opacity: 0.9;
             }
 
@@ -1804,7 +1822,10 @@
     <!-- Mobile-only horizontal featured strip -->
     <div class="mobile-featured-strip" id="mobileFeaturedStrip">
         <div class="mobile-strip-header">
-            <span>🔥 Hot Deals</span>
+            <div class="mobile-strip-titles">
+                <span>🔥 Hot Deals</span>
+                <a href="packages.html" class="mobile-strip-packages">📦 Packages</a>
+            </div>
             <a href="inventory.html" class="mobile-strip-viewall">View All →</a>
         </div>
         <div class="mobile-strip-scroll" id="mobileFeaturedScroll">
