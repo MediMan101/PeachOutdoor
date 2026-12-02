@@ -211,6 +211,93 @@ function jsonLdScript(value) {
   return '<script type="application/ld+json">' + text + '</script>';
 }
 
+// Same menu as the site's pages, so the blog reads as part of the site.
+// Keep in step with the menu in index.html when items change.
+const MENU = [
+  ['Home', '/'],
+  ['Inventory', '/inventory.html'],
+  ['Lineup', '/lineup.html'],
+  ['Packages', '/packages.html'],
+  ['Financing', '/financing.html'],
+  ['Contact', '/contact.html'],
+  ['About Us', '/about.html'],
+  ['Reviews', '/reviews.html'],
+  ['Delivery', '/delivery.html'],
+  ['Blog', '/blog'],
+];
+
+function navHtml(active) {
+  const links = MENU.map(([label, href]) =>
+    `<li><a href="${href}"${label === active ? ' class="active" aria-current="page"' : ''}>${label}</a></li>`
+  ).join('');
+  return `<nav class="site-nav" aria-label="Main"><ul class="nav-links">${links}</ul></nav>`;
+}
+
+function footerHtml() {
+  return `<footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Peach Outdoor</h4>
+        <p>Your trusted partner for tractors, implements, zero-turns, mowers and trailers in Central Alabama.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="/inventory.html">View Inventory</a>
+        <a href="/packages.html">Packages</a>
+        <a href="/financing.html">Apply for Financing</a>
+        <a href="/contact.html">Contact Us</a>
+        <a href="/blog">Blog</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; Peach Outdoor &middot; Clanton, AL</div>
+  </footer>`;
+}
+
+const SITE_CSS = `
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; margin: 0; background: #fff; color: #222; line-height: 1.6; }
+  .site-header { background: #fff; padding: 14px 40px; border-bottom: 1px solid #eee; display: flex; align-items: center; }
+  .logo { display: flex; align-items: center; text-decoration: none; }
+  .logo img { height: 80px; width: auto; }
+  .site-nav { background: rgba(20, 20, 20, 0.92); }
+  .nav-links { display: flex; flex-wrap: wrap; justify-content: center; list-style: none; margin: 0; padding: 0; }
+  .nav-links a { color: #fff; text-decoration: none; font-size: 0.95em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; padding: 14px 20px; display: block; }
+  .nav-links a:hover { background: #FFDAB9; color: #333; }
+  .nav-links a.active { background: #ff6b35; color: #fff; }
+  .page { max-width: 1000px; margin: 0 auto; padding: 40px 24px 56px; }
+  .page h1 { font-size: 2.1em; line-height: 1.2; color: #1a1a1a; margin: 0 0 8px; }
+  .page h1::after { content: ""; display: block; width: 56px; height: 4px; background: #ff6b35; margin-top: 12px; border-radius: 2px; }
+  .page h2 { color: #1a1a1a; margin-top: 1.6em; }
+  .page h3 { color: #1a1a1a; }
+  .page a { color: #e85d2a; }
+  .meta { color: #777; font-size: 0.95em; margin: 12px 0 0; }
+  .subtitle { font-size: 1.15em; color: #444; margin: 10px 0 0; }
+  .lede { color: #555; font-size: 1.05em; }
+  .post-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 18px; }
+  .post-list li { background: #fff; border: 1px solid #eee; border-left: 5px solid #ff6b35; border-radius: 8px; padding: 20px 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); transition: box-shadow 0.2s; }
+  .post-list li:hover { box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+  .post-list a.post-title { color: #1a1a1a; font-weight: 700; font-size: 1.25em; text-decoration: none; }
+  .post-list a.post-title:hover { color: #e85d2a; }
+  .post-list p { margin: 8px 0 0; color: #444; }
+  .empty { background: #fff7f2; border: 1px solid #ffd9c7; border-radius: 8px; padding: 20px 24px; margin-top: 28px; }
+  .hero-image { width: 100%; height: auto; border-radius: 10px; margin: 20px 0 8px; }
+  .article-body { font-size: 1.05em; }
+  .article-body img { max-width: 100%; height: auto; border-radius: 6px; }
+  .faqs { margin-top: 36px; border-top: 3px solid #ff6b35; padding-top: 8px; }
+  .site-footer { background: #1a1a1a; color: #fff; padding: 56px 40px 28px; }
+  .footer-content { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr; gap: 40px; margin-bottom: 32px; }
+  .footer-section h4 { font-size: 1.2em; margin: 0 0 16px; color: #ff6b35; }
+  .footer-section p, .footer-section a { color: #ccc; text-decoration: none; line-height: 2; display: block; }
+  .footer-section a:hover { color: #ff6b35; }
+  .footer-bottom { text-align: center; padding-top: 24px; border-top: 1px solid #333; color: #999; font-size: 0.9em; }
+  @media (max-width: 700px) {
+    .site-header { padding: 10px 16px; }
+    .logo img { height: 60px; }
+    .nav-links a { padding: 12px 12px; font-size: 0.85em; }
+    .footer-content { grid-template-columns: 1fr; }
+    .page { padding: 28px 18px 40px; }
+  }
+`;
+
 export function renderPage({ title, description, canonical, ogImage, ogType = 'website', robots, jsonLd, body }) {
   const head = [
     '<meta charset="utf-8">',
@@ -232,28 +319,15 @@ export function renderPage({ title, description, canonical, ogImage, ogType = 'w
 <html lang="en">
 <head>
   ${head}
-  <style>
-    body { font-family: system-ui, Arial, sans-serif; color: #222; margin: 0; background: #fafafa; }
-    header, main, footer { max-width: 820px; margin: 0 auto; padding: 0 20px; }
-    header { padding-top: 20px; }
-    header a { color: #2a7d2e; text-decoration: none; font-weight: 600; }
-    main { background: #fff; padding: 28px 32px; margin-top: 16px; border-radius: 8px; line-height: 1.6; }
-    h1 { line-height: 1.2; }
-    .meta { color: #666; font-size: 14px; }
-    .subtitle { font-size: 18px; color: #444; }
-    .post-list { list-style: none; padding: 0; }
-    .post-list li { border-bottom: 1px solid #eee; padding: 16px 0; }
-    .post-list a { color: #2a7d2e; font-weight: 600; font-size: 18px; text-decoration: none; }
-    img { max-width: 100%; height: auto; }
-    footer { padding: 20px; color: #777; font-size: 14px; }
-  </style>
+  <style>${SITE_CSS}</style>
 </head>
 <body>
-  <header><a href="/">Peach Outdoor</a></header>
-  <main>
+  <header class="site-header"><a class="logo" href="/"><img src="/PeachOutdoorLogo.png" alt="Peach Outdoor" height="80"></a></header>
+  ${navHtml('Blog')}
+  <main class="page">
 ${body}
   </main>
-  <footer>Peach Outdoor &middot; Clanton, AL</footer>
+  ${footerHtml()}
 </body>
 </html>
 `;
@@ -263,16 +337,17 @@ export function renderBlogList(rows) {
   const items = rows.map(r => {
     const date = formatDate(r.published_at || r.updated_at);
     return `      <li>
-        <a href="/blog/${encodeURIComponent(r.slug)}">${escapeHtml(r.title)}</a>
+        <a class="post-title" href="/blog/${encodeURIComponent(r.slug)}">${escapeHtml(r.title)}</a>
         <div class="meta">${escapeHtml(date)}${r.category ? ' &middot; ' + escapeHtml(r.category) : ''}</div>
         ${r.meta_description ? '<p>' + escapeHtml(r.meta_description) + '</p>' : ''}
       </li>`;
   }).join('\n');
 
   const body = `    <h1>Blog</h1>
+    <p class="lede">Buying guides and tips for tractors, mowers and equipment from Peach Outdoor in Clanton, Alabama.</p>
     ${rows.length
       ? '<ul class="post-list">\n' + items + '\n    </ul>'
-      : '<p>Articles are coming soon. In the meantime, <a href="/inventory.html">browse our inventory</a>.</p>'}`;
+      : '<div class="empty"><p>Articles are coming soon. In the meantime, <a href="/inventory.html">browse our inventory</a>.</p></div>'}`;
 
   return renderPage({
     title: 'Blog | Peach Outdoor',
@@ -299,11 +374,16 @@ export function renderArticle(row) {
   const meta = [formatDate(row.published_at), row.author_name ? 'By ' + row.author_name : '', row.read_time || '']
     .filter(Boolean).map(escapeHtml).join(' &middot; ');
 
+  const hero = row.image_url
+    ? `<img class="hero-image" src="${escapeHtml(row.image_url)}" alt="${escapeHtml(row.title)}">`
+    : '';
+
   const body = `    <article>
     <h1>${escapeHtml(row.title)}</h1>
     ${row.subtitle ? '<p class="subtitle">' + escapeHtml(row.subtitle) + '</p>' : ''}
     ${meta ? '<p class="meta">' + meta + '</p>' : ''}
-    ${row.content_html || ''}${faqBlock}
+    ${hero}
+    <div class="article-body">${row.content_html || ''}</div>${faqBlock}
     </article>`;
 
   return renderPage({
