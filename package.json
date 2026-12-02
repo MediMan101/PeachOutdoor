@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "description": "Netlify Functions for Peach Outdoor website",
   "dependencies": {
-    "nodemailer": "^6.9.7"
+    "@netlify/database": "^2.0.4",
+    "nodemailer": "^6.9.7",
+    "sanitize-html": "^2.18.2"
+  },
+  "overrides": {
+    "htmlparser2": "^9.1.0"
   }
 }
