@@ -41,7 +41,7 @@
             justify-content: space-between;
         }
         .top-bar .logo-link img {
-            height: 69px;
+            height: 92px;
             width: auto;
             display: block;
         }
@@ -382,6 +382,10 @@
 
         /* ── Mobile ── */
         @media (max-width: 768px) {
+            .top-bar .logo-link img {
+                height: 71px;
+            }
+
             .page-layout { flex-direction: column; padding: 16px; }
             .sidebar { width: 100%; position: static; }
             .cards-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
