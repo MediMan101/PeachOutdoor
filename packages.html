@@ -2,6 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T87PCFP6GH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-T87PCFP6GH');
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Package Deals | Peach Outdoor, Clanton AL</title>
     <meta name="description" content="Package deals from Peach Outdoor in Clanton, AL: a tractor or mower with its attachments and trailer, priced as one bundle.">
@@ -47,6 +56,9 @@
         .note { font-size: 13px; color: #8a5a00; background: #fff6e0; border-radius: 6px; padding: 8px 10px; }
         .cta { margin-top: auto; display: inline-block; text-align: center; background: #2d6a4f; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 6px; }
         .cta:hover { background: #1b4332; }
+        button.cta { border: 0; font: inherit; font-size: 16px; cursor: pointer; }
+        .askNote { font-size: 14px; color: #1b4332; background: #eef8f2; border-radius: 6px; padding: 8px 10px; }
+        .askNote a { color: #1b4332; font-weight: 700; }
         .ref { font-size: 13px; color: #777; }
         .fine { text-align: center; color: #666; font-size: 13px; margin-top: 28px; }
     </style>
@@ -113,6 +125,34 @@
                 return urls;
             }
 
+            // Opens the Kenect chat. Kenect has no way to pre-fill a message, so the
+            // package is copied to the clipboard for the visitor to paste, and the
+            // page address is set to this package (Kenect reads the page address
+            // when the chat opens).
+            function askAboutPackage(p, note) {
+                var label = p.AdNumber
+                    ? 'Package #' + p.AdNumber + ' (' + (p.Name || 'package deal') + ')'
+                    : (p.Name || 'package deal');
+                note.hidden = false;
+                note.textContent = 'Mention ' + label + ' in your message.';
+                if (p.AdNumber && window.history && history.replaceState) {
+                    history.replaceState(null, '', '?package=' + encodeURIComponent(p.AdNumber));
+                }
+                if (typeof window.openKenect === 'function' && window.openKenect()) {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(label).then(function () {
+                            note.textContent = label + ' is copied. Paste it into the chat so we know which package you mean.';
+                        }).catch(function () {});
+                    }
+                } else {
+                    note.textContent = 'Our chat is still loading. Call us at 205-280-8838 or use the ';
+                    var link = el('a', '', 'contact page');
+                    link.href = 'contact.html';
+                    note.appendChild(link);
+                    note.appendChild(document.createTextNode('.'));
+                }
+            }
+
             function card(p) {
                 var c = el('article', 'card' + (p.Featured ? ' featured' : ''));
                 var urls = photoList(p);
@@ -170,9 +210,13 @@
                     body.appendChild(el('div', 'note', 'Part of this package has sold. Call us about the current version of this deal.'));
                 }
 
-                var cta = el('a', 'cta', 'Ask about this package');
-                cta.href = 'contact.html';
+                var cta = el('button', 'cta', 'Ask about this package');
+                cta.type = 'button';
+                var askNote = el('div', 'askNote');
+                askNote.hidden = true;
+                cta.addEventListener('click', function () { askAboutPackage(p, askNote); });
                 body.appendChild(cta);
+                body.appendChild(askNote);
                 if (p.AdNumber) body.appendChild(el('div', 'ref', 'Package #' + p.AdNumber));
 
                 c.appendChild(body);
@@ -195,5 +239,39 @@
                 });
         })();
     </script>
+
+<!-- Kenect "Text Us" widget (messages land in the Kenect inbox) -->
+<script async src='https://bit.ly/3Zyjlxs' type='text/javascript'></script>
+<script>
+/* openKenect(): opens the Kenect widget from our own buttons.
+   Kenect only offers a toggle, so check the panel is closed first.
+   Also reports widget opens / sent messages to Google Analytics
+   (no names or phone numbers are sent to GA). */
+(function () {
+    var TOKEN = 'YMG00J4LwubAnqrXw9851g';
+    function isOpen() {
+        var w = document.getElementById('iframe-wrapper-' + TOKEN);
+        return !!w && !w.classList.contains('display-none-' + TOKEN);
+    }
+    window.openKenect = function () {
+        if (isOpen()) return true;
+        if (typeof window.toggleKenectWidget === 'function') {
+            window.toggleKenectWidget();
+            return true;
+        }
+        return false;
+    };
+    window.addEventListener('message', function (event) {
+        var type = event && event.data && event.data.type;
+        if (typeof gtag !== 'function') return;
+        if (type === 'EVENT_WIDGET_OPENED') {
+            gtag('event', 'kenect_widget_opened', { event_category: 'KenectWidget' });
+        } else if (type === 'EVENT_SEND_MESSAGE') {
+            gtag('event', 'kenect_message_sent', { event_category: 'KenectWidget' });
+        }
+    });
+})();
+</script>
+<!-- End Kenect widget -->
 </body>
 </html>
