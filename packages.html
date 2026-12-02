@@ -12,6 +12,7 @@
     <meta property="og:image" content="https://peachoutdoor.com/PeachOutdoorLogo.png">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        [hidden] { display: none !important; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f2f2f2; color: #1a1a1a; }
         .top-bar { background: #1a1a1a; color: #fff; padding: 12px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
         .top-bar a { color: #fff; text-decoration: none; font-weight: 600; margin-left: 18px; }
@@ -28,6 +29,10 @@
         .photo { width: 100%; aspect-ratio: 4 / 3; background: #e6e6e6; display: flex; align-items: center; justify-content: center; }
         .photo img { width: 100%; height: 100%; object-fit: cover; }
         .photo span { color: #888; font-size: 14px; }
+        .thumbs { display: flex; gap: 6px; padding: 8px; overflow-x: auto; background: #fafafa; border-bottom: 1px solid #eee; }
+        .thumb { flex: 0 0 auto; width: 72px; height: 54px; padding: 0; border: 2px solid transparent; border-radius: 4px; overflow: hidden; background: #e6e6e6; cursor: pointer; }
+        .thumb.on, .thumb:focus-visible { border-color: #52b788; }
+        .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
         .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
         .badge { display: inline-block; align-self: flex-start; background: #52b788; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
         .name { font-size: 21px; font-weight: 700; }
@@ -50,6 +55,7 @@
     <header class="top-bar">
         <a class="brand" href="index.html">Peach Outdoor</a>
         <nav>
+            <a href="index.html">Home</a>
             <a href="inventory.html">Inventory</a>
             <a href="packages.html">Packages</a>
             <a href="financing.html">Financing</a>
@@ -90,19 +96,58 @@
                 return li;
             }
 
+            // Only https image links are shown. Anything else is ignored.
+            function isSafeUrl(u) {
+                return typeof u === 'string' && /^https:\/\//i.test(u);
+            }
+
+            // The package's own photos first. If it has none, fall back to the
+            // primary photo of each item in the package.
+            function photoList(p) {
+                var urls = (p.PhotoURLs || []).filter(isSafeUrl);
+                if (urls.length === 0) {
+                    (p.Items || []).forEach(function (item) {
+                        if (isSafeUrl(item.PrimaryPhotoURL) && urls.indexOf(item.PrimaryPhotoURL) < 0) urls.push(item.PrimaryPhotoURL);
+                    });
+                }
+                return urls;
+            }
+
             function card(p) {
                 var c = el('article', 'card' + (p.Featured ? ' featured' : ''));
+                var urls = photoList(p);
                 var photo = el('div', 'photo');
-                if (p.PhotoURLs && p.PhotoURLs.length) {
+                if (urls.length) {
                     var img = el('img');
-                    img.src = p.PhotoURLs[0];
+                    img.src = urls[0];
                     img.alt = p.Name || 'Package deal';
-                    img.loading = 'lazy';
                     photo.appendChild(img);
+                    c.appendChild(photo);
+
+                    if (urls.length > 1) {
+                        var thumbs = el('div', 'thumbs');
+                        urls.forEach(function (url, i) {
+                            var b = el('button', 'thumb' + (i === 0 ? ' on' : ''));
+                            b.type = 'button';
+                            b.setAttribute('aria-label', 'Show photo ' + (i + 1) + ' of ' + urls.length);
+                            var t = el('img');
+                            t.src = url;
+                            t.alt = '';
+                            t.loading = 'lazy';
+                            b.appendChild(t);
+                            b.addEventListener('click', function () {
+                                img.src = url;
+                                Array.prototype.forEach.call(thumbs.children, function (x) { x.classList.remove('on'); });
+                                b.classList.add('on');
+                            });
+                            thumbs.appendChild(b);
+                        });
+                        c.appendChild(thumbs);
+                    }
                 } else {
                     photo.appendChild(el('span', '', 'Photo coming soon'));
+                    c.appendChild(photo);
                 }
-                c.appendChild(photo);
 
                 var body = el('div', 'body');
                 if (p.Featured) body.appendChild(el('span', 'badge', 'Featured'));
