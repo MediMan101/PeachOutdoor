@@ -1,1 +1,74 @@
-[]
+[
+    {
+        "PackageID":  1,
+        "AdNumber":  17166,
+        "Slug":  "ls-mt235h-17166",
+        "Name":  "LS MT235H",
+        "Headline":  "CLOSEOUT - 5 PKGS",
+        "Description":  "Get yours before they are gone and rates go up. RIGHT NOW GET IT FOR $339/mo",
+        "Location":  "CLA",
+        "Featured":  true,
+        "Price":  33019,
+        "MSRP_Total":  32362,
+        "Savings":  -657,
+        "ItemCount":  4,
+        "AvailableCount":  4,
+        "PhotoURLs":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/1/photo_20261202162112663_af70fc.jpg"
+                      ],
+        "Items":  [
+                      {
+                          "InventoryID":  22239,
+                          "Role":  "Loader",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "LS",
+                          "Series":  "LL",
+                          "Model":  "LL3302",
+                          "Description":  "LS LOADER LL3302",
+                          "MSRP":  4690,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  22240,
+                          "Role":  "Tractor",
+                          "IsPrimary":  true,
+                          "Manufacturer":  "LS",
+                          "Series":  "MT2",
+                          "Model":  "MT235HE",
+                          "Description":  "LS TRACTOR MT235HE HST 4WD",
+                          "MSRP":  24560,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/22240_2340002922/photo_125339.jpg"
+                      },
+                      {
+                          "InventoryID":  25190,
+                          "Role":  "Implement",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "BAD",
+                          "Series":  "BBRC",
+                          "Model":  "BBRCSC60SD",
+                          "Description":  "BAD BOY Brush Cutter 5ft Slip Clutch - SD",
+                          "MSRP":  1938,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  25335,
+                          "Role":  "Implement",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "BAD",
+                          "Series":  "BBBB",
+                          "Model":  "BBBB60",
+                          "Description":  "BAD BOY 60\" Box Blade",
+                          "MSRP":  1174,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      }
+                  ]
+    }
+]
