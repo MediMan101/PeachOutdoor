@@ -222,7 +222,6 @@ const MENU = [
   ['Contact', '/contact.html'],
   ['About Us', '/about.html'],
   ['Reviews', '/reviews.html'],
-  ['Delivery', '/delivery.html'],
   ['Blog', '/blog'],
 ];
 
