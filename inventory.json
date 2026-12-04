@@ -6871,7 +6871,8 @@
         "SpecModel":  null,
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfw/bbfw12/photo_20261203141624_af9cb7.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfw/bbfw12/photo_20261203141640_0120bf.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfw/bbfw12/photo_20261203141640_0120bf.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfw/bbfw12/photo_20261204153750_db4149.jpg"
                       ]
     },
     {
@@ -7377,31 +7378,6 @@
         "Model":  "BBRCSC48SD",
         "Description":  "BAD BOY Brush Cutter 4ft Slip Clutch - SD",
         "SerialNumber":  "BBRCSC48SDBK10260021",
-        "Location":  "CLA",
-        "MSRP":  1817,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbrc/bbrcsc48sd/photo_20261203141956_91099c.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbrc/bbrcsc48sd/photo_20261203141956_91099c.jpg"
-    },
-    {
-        "InventoryID":  27247,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "IMP",
-        "Series":  "BBRC",
-        "Model":  "BBRCSC48SD",
-        "Description":  "BAD BOY Brush Cutter 4ft Slip Clutch - SD",
-        "SerialNumber":  "BBRCSC48SDBK10260022",
         "Location":  "CLA",
         "MSRP":  1817,
         "Web_Price":  null,
@@ -11336,7 +11312,12 @@
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "3026",
-        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153319_5a683f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153341_e67b56.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153354_26ac33.jpg"
+                      ]
     },
     {
         "InventoryID":  24983,
@@ -11361,7 +11342,12 @@
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "3026",
-        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153319_5a683f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153341_e67b56.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153354_26ac33.jpg"
+                      ]
     },
     {
         "InventoryID":  22414,
@@ -11487,7 +11473,12 @@
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "3026",
-        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg"
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261123160001_07c38f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153319_5a683f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153341_e67b56.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/30/bb3026hil/photo_20261204153354_26ac33.jpg"
+                      ]
     },
     {
         "InventoryID":  23066,
@@ -12573,33 +12564,6 @@
                       ]
     },
     {
-        "InventoryID":  27414,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035HILB",
-        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER AND BBH400 BACKHOE",
-        "SerialNumber":  "TFLP00978",
-        "Location":  "CLA",
-        "MSRP":  45628,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "4035",
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  25505,
         "Manufacturer":  "Bad Boy",
         "Department":  "TRACTOR",
@@ -12685,6 +12649,33 @@
                       }
     },
     {
+        "InventoryID":  27414,
+        "Manufacturer":  "Bad Boy",
+        "Department":  "TRACTOR",
+        "Series":  "40",
+        "Model":  "BB4035HILB",
+        "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400 LOADER AND BBH400 BACKHOE",
+        "SerialNumber":  "TFLP00978",
+        "Location":  "CLA",
+        "MSRP":  45628,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "4035",
+        "AllPhotos":  {
+
+                      }
+    },
+    {
         "InventoryID":  27412,
         "Manufacturer":  "Bad Boy",
         "Department":  "TRACTOR",
@@ -12709,7 +12700,8 @@
         "SpecModel":  "5045",
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261204153121_e14581.jpg"
                       ]
     },
     {
@@ -12737,7 +12729,8 @@
         "SpecModel":  "5045",
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261204153121_e14581.jpg"
                       ]
     },
     {
@@ -13003,13 +12996,16 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153202_768e75.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "5055",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153202_768e75.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153212_884ed3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153218_18f589.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153237_42b1c5.jpg"
+                      ]
     },
     {
         "InventoryID":  25630,
@@ -13030,13 +13026,16 @@
         "FeaturedItem":  false,
         "Notes":  "See Dealer for Details.",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153202_768e75.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "5055",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153202_768e75.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153212_884ed3.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153218_18f589.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055ch/photo_20261204153237_42b1c5.jpg"
+                      ]
     },
     {
         "InventoryID":  25992,
@@ -13063,7 +13062,9 @@
         "SpecModel":  "5055",
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202134101_7b7b9c.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153503_d80908.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153525_cf4e54.jpg"
                       ]
     },
     {
@@ -13091,7 +13092,9 @@
         "SpecModel":  "5055",
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202134101_7b7b9c.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153503_d80908.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153525_cf4e54.jpg"
                       ]
     },
     {
@@ -13119,7 +13122,9 @@
         "SpecModel":  "5055",
         "AllPhotos":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202134101_7b7b9c.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261202140212_c8646f.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153503_d80908.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5055cs/photo_20261204153525_cf4e54.jpg"
                       ]
     },
     {
@@ -13345,118 +13350,6 @@
                       ]
     },
     {
-        "InventoryID":  27240,
-        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
-        "Department":  "CANOPY",
-        "Series":  "STD",
-        "Model":  "CANTPALM",
-        "Description":  "Aluminum Tread Plate Std. Canopy",
-        "SerialNumber":  "207154-6",
-        "Location":  "CLA",
-        "MSRP":  549,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27241,
-        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
-        "Department":  "CANOPY",
-        "Series":  "STD",
-        "Model":  "CANTPALM",
-        "Description":  "Aluminum Tread Plate Std. Canopy",
-        "SerialNumber":  "207154-7",
-        "Location":  "CLA",
-        "MSRP":  549,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27242,
-        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
-        "Department":  "CANOPY",
-        "Series":  "STD",
-        "Model":  "CANTPALM",
-        "Description":  "Aluminum Tread Plate Std. Canopy",
-        "SerialNumber":  "207154-8",
-        "Location":  "CLA",
-        "MSRP":  549,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27243,
-        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
-        "Department":  "CANOPY",
-        "Series":  "STD",
-        "Model":  "CANTPALM",
-        "Description":  "Aluminum Tread Plate Std. Canopy",
-        "SerialNumber":  "207154-9",
-        "Location":  "CLA",
-        "MSRP":  549,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27147,
         "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
         "Department":  "CANOPY",
@@ -13548,6 +13441,118 @@
         "Model":  "CANTPALM",
         "Description":  "Aluminum Tread Plate Std. Canopy",
         "SerialNumber":  "268700-5",
+        "Location":  "CLA",
+        "MSRP":  549,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27240,
+        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
+        "Department":  "CANOPY",
+        "Series":  "STD",
+        "Model":  "CANTPALM",
+        "Description":  "Aluminum Tread Plate Std. Canopy",
+        "SerialNumber":  "207154-6",
+        "Location":  "CLA",
+        "MSRP":  549,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27241,
+        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
+        "Department":  "CANOPY",
+        "Series":  "STD",
+        "Model":  "CANTPALM",
+        "Description":  "Aluminum Tread Plate Std. Canopy",
+        "SerialNumber":  "207154-7",
+        "Location":  "CLA",
+        "MSRP":  549,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27242,
+        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
+        "Department":  "CANOPY",
+        "Series":  "STD",
+        "Model":  "CANTPALM",
+        "Description":  "Aluminum Tread Plate Std. Canopy",
+        "SerialNumber":  "207154-8",
+        "Location":  "CLA",
+        "MSRP":  549,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130022438_39f9e4.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/burdeshaw/std/cantpalm/photo_20261130023759_d88d74.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27243,
+        "Manufacturer":  "Burdeshaw Tractor Canopies (BTC)",
+        "Department":  "CANOPY",
+        "Series":  "STD",
+        "Model":  "CANTPALM",
+        "Description":  "Aluminum Tread Plate Std. Canopy",
+        "SerialNumber":  "207154-9",
         "Location":  "CLA",
         "MSRP":  549,
         "Web_Price":  null,
@@ -14845,33 +14850,6 @@
         "Model":  "82x22 5200CH",
         "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
         "SerialNumber":  "73XBC222XTT001129",
-        "Location":  "CLA",
-        "MSRP":  5995,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  27347,
-        "Manufacturer":  "G2 TRAILERS",
-        "Department":  "TRAILER",
-        "Series":  "10K",
-        "Model":  "82x22 5200CH",
-        "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
-        "SerialNumber":  "73XBC222XTT001173",
         "Location":  "CLA",
         "MSRP":  5995,
         "Web_Price":  null,
@@ -18709,33 +18687,6 @@
                       }
     },
     {
-        "InventoryID":  27479,
-        "Manufacturer":  "IronCraft",
-        "Department":  "IMP",
-        "Series":  "GRAPPLE",
-        "Model":  "SERG48",
-        "Description":  "IRONCRAFT 48\" Economy Single Cylinder Root Grapple",
-        "SerialNumber":  "427228",
-        "Location":  "CLA",
-        "MSRP":  1588.62,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  27480,
         "Manufacturer":  "IronCraft",
         "Department":  "IMP",
@@ -19580,33 +19531,6 @@
         "Model":  "SERG60",
         "Description":  "IRONCRAFT 60\" Economy Single Cylinder Root Grapple",
         "SerialNumber":  "423787",
-        "Location":  "CLA",
-        "MSRP":  1525.18,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
-        "InventoryID":  25568,
-        "Manufacturer":  "IronCraft",
-        "Department":  "IMP",
-        "Series":  "GRAPPLE",
-        "Model":  "SERG60",
-        "Description":  "IRONCRAFT 60\" Economy Single Cylinder Root Grapple",
-        "SerialNumber":  "418222",
         "Location":  "CLA",
         "MSRP":  1525.18,
         "Web_Price":  null,
@@ -21406,34 +21330,6 @@
                       ]
     },
     {
-        "InventoryID":  27387,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT1",
-        "Model":  "MT125",
-        "Description":  "LS Tractor MT125 4wd Tractor",
-        "SerialNumber":  "KLJ23091JTJ026047",
-        "Location":  "CLA",
-        "MSRP":  22689.6,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "MT125",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141354_7d34f6.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27509,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -21613,6 +21509,180 @@
         "Model":  "MT226E",
         "Description":  "LS TRACTOR MT226E GEAR 4WD",
         "SerialNumber":  "KLJ24361PTJ003822",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27542,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361PTJ003819",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27544,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361CTJ003817",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27546,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361KTJ003773",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27548,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361JTJ003774",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27550,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361HTJ003815",
+        "Location":  "CLA",
+        "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27552,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361ETJ003816",
         "Location":  "CLA",
         "MSRP":  28430.4,
         "Web_Price":  null,
@@ -21994,13 +22064,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT226HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155410_e54811.jpg"
+                      ]
     },
     {
         "InventoryID":  25385,
@@ -22021,13 +22092,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT226HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155410_e54811.jpg"
+                      ]
     },
     {
         "InventoryID":  23485,
@@ -22048,13 +22120,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT226HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155141_3efc82.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226hec/photo_20261204155410_e54811.jpg"
+                      ]
     },
     {
         "InventoryID":  24667,
@@ -22118,34 +22191,6 @@
                       ]
     },
     {
-        "InventoryID":  27106,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT232E",
-        "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401CSJ001417",
-        "Location":  "CLA",
-        "MSRP":  32953.6,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "MT232E",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27094,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22181,62 +22226,6 @@
         "Model":  "MT232E",
         "Description":  "LS TRACTOR MT232E GEAR 4WD",
         "SerialNumber":  "KLJ24401VTJ001654",
-        "Location":  "CLA",
-        "MSRP":  32953.6,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "MT232E",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27167,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT232E",
-        "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401CTJ001659",
-        "Location":  "CLA",
-        "MSRP":  32953.6,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "MT232E",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27169,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT232E",
-        "Description":  "LS TRACTOR MT232E GEAR 4WD",
-        "SerialNumber":  "KLJ24401KTJ001651",
         "Location":  "CLA",
         "MSRP":  32953.6,
         "Web_Price":  null,
@@ -22342,6 +22331,90 @@
                       ]
     },
     {
+        "InventoryID":  27106,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232E",
+        "Description":  "LS TRACTOR MT232E GEAR 4WD",
+        "SerialNumber":  "KLJ24401CSJ001417",
+        "Location":  "CLA",
+        "MSRP":  32953.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT232E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27167,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232E",
+        "Description":  "LS TRACTOR MT232E GEAR 4WD",
+        "SerialNumber":  "KLJ24401CTJ001659",
+        "Location":  "CLA",
+        "MSRP":  32953.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT232E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27169,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232E",
+        "Description":  "LS TRACTOR MT232E GEAR 4WD",
+        "SerialNumber":  "KLJ24401KTJ001651",
+        "Location":  "CLA",
+        "MSRP":  32953.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT232E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103504_997c8a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232e/photo_20261202103515_472547.jpg"
+                      ]
+    },
+    {
         "InventoryID":  25597,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22426,6 +22499,35 @@
                       ]
     },
     {
+        "InventoryID":  27554,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232H",
+        "Description":  "LS TRACTOR MT232H HST ",
+        "SerialNumber":  "KLJ24441CSJ001189",
+        "Location":  "CLA",
+        "MSRP":  36700.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155455_234904.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155455_234904.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155516_8b28ff.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155526_7fa7f3.jpg"
+                      ]
+    },
+    {
         "InventoryID":  24657,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22444,13 +22546,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT232HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155625_fd127d.jpg"
+                      ]
     },
     {
         "InventoryID":  22639,
@@ -22471,13 +22574,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT232HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155625_fd127d.jpg"
+                      ]
     },
     {
         "InventoryID":  25080,
@@ -22498,13 +22602,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT232HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155625_fd127d.jpg"
+                      ]
     },
     {
         "InventoryID":  25050,
@@ -22525,13 +22630,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT232HEC",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155552_134d28.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232hec/photo_20261204155625_fd127d.jpg"
+                      ]
     },
     {
         "InventoryID":  22497,
@@ -22671,34 +22777,6 @@
                       ]
     },
     {
-        "InventoryID":  27145,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242E",
-        "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381TTJ001757",
-        "Location":  "CLA",
-        "MSRP":  30288.8,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242e/photo_20261202103537_1b6c4f.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  null,
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242e/photo_20261202103537_1b6c4f.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242e/photo_20261202103603_e8424f.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27171,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22755,15 +22833,15 @@
                       ]
     },
     {
-        "InventoryID":  27157,
+        "InventoryID":  27145,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT242E",
         "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381PTJ001811",
+        "SerialNumber":  "KLJ24381TTJ001757",
         "Location":  "CLA",
-        "MSRP":  35378.8,
+        "MSRP":  30288.8,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -22783,13 +22861,13 @@
                       ]
     },
     {
-        "InventoryID":  27159,
+        "InventoryID":  27157,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
         "Series":  "MT2",
         "Model":  "MT242E",
         "Description":  "LS TRACTOR MT242E GEAR 4WD",
-        "SerialNumber":  "KLJ24381KTJ001812",
+        "SerialNumber":  "KLJ24381PTJ001811",
         "Location":  "CLA",
         "MSRP":  35378.8,
         "Web_Price":  null,
@@ -23063,6 +23141,34 @@
         "SerialNumber":  "KLJ24381KTJ001793",
         "Location":  "CLA",
         "MSRP":  36460,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103625_08140b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT242HE",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103625_08140b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103652_788cce.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27556,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242HE",
+        "Description":  "LS TRACTOR MT242HE HST 4WD",
+        "SerialNumber":  "KLJ24381TTJ001886",
+        "Location":  "CLA",
+        "MSRP":  33640,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -23445,13 +23551,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  25394,
@@ -23472,13 +23576,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  25311,
@@ -23499,13 +23601,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  25302,
@@ -23556,13 +23656,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  25388,
@@ -23583,13 +23681,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  24661,
@@ -23610,13 +23706,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  24690,
@@ -23637,13 +23731,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt345e/photo_20261204154138_4f03dc.jpg"
     },
     {
         "InventoryID":  24653,
@@ -23762,13 +23854,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT347",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg"
     },
     {
         "InventoryID":  25107,
@@ -23789,13 +23879,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT347",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg"
     },
     {
         "InventoryID":  25060,
@@ -23816,13 +23904,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT347",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg"
     },
     {
         "InventoryID":  25994,
@@ -23843,13 +23929,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MT347",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt347hc/photo_20261204154718_a80bd6.jpg"
     },
     {
         "InventoryID":  21825,
@@ -24823,6 +24907,33 @@
         "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16354fsrfil/photo_20261203091610_80b2d3.jpg"
     },
     {
+        "InventoryID":  27559,
+        "Manufacturer":  "Mahindra USA",
+        "Department":  "TRACTOR",
+        "Series":  "1600",
+        "Model":  "16404FSIL",
+        "Description":  "USED - Mahindra 1640 4wd Shuttle Shift Industrial Tire w/Loader",
+        "SerialNumber":  "40G210210883",
+        "Location":  "CLA",
+        "MSRP":  17900,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  true,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  "1640 HST",
+        "AllPhotos":  {
+
+                      }
+    },
+    {
         "InventoryID":  22522,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
@@ -25236,13 +25347,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/4500/45504iflsk/photo_20261204160149_b54d19.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "4550",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/4500/45504iflsk/photo_20261204160149_b54d19.jpg"
     },
     {
         "InventoryID":  20537,
@@ -25373,13 +25482,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261204155053_3d9d67.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "6065",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261204155053_3d9d67.jpg"
     },
     {
         "InventoryID":  25231,
@@ -25400,13 +25507,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "6075",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg"
     },
     {
         "InventoryID":  27380,
@@ -25427,13 +25532,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "6075",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg"
     },
     {
         "InventoryID":  27384,
@@ -25454,13 +25557,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "6075",
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60754fpal/photo_20261204155104_b743fc.jpg"
     },
     {
         "InventoryID":  23434,
@@ -25688,6 +25789,33 @@
         "SerialNumber":  "40G240840112",
         "Location":  "CLA",
         "MSRP":  28400,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  true,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  null,
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  false,
+        "SpecModel":  null,
+        "AllPhotos":  {
+
+                      }
+    },
+    {
+        "InventoryID":  27540,
+        "Manufacturer":  "Peach Outdoor",
+        "Department":  "TRACTOR",
+        "Series":  "USED",
+        "Model":  "2126",
+        "Description":  "USED - MAHINDRA 2126 4WD W/LOADER",
+        "SerialNumber":  "MBNMFL6DKRZL00171",
+        "Location":  "CLA",
+        "MSRP":  21148,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
