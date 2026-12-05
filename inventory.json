@@ -16920,33 +16920,6 @@
                       }
     },
     {
-        "InventoryID":  20959,
-        "Manufacturer":  "IronCraft",
-        "Department":  "IMP",
-        "Series":  "DISC",
-        "Model":  "7112",
-        "Description":  "IRON CRAFT 12x16\" Disc Harrow",
-        "SerialNumber":  "367569",
-        "Location":  "CLA",
-        "MSRP":  1380,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  19870,
         "Manufacturer":  "IronCraft",
         "Department":  "IMP",
