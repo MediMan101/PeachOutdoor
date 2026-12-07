@@ -391,6 +391,84 @@
             .cards-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
             .top-bar .page-title { display: none; }
         }
+            /* ── Nav ── */
+        nav {
+            background: #1a1a2e;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        nav .logo img {
+            height: 85px;
+            display: block;
+        }
+        nav .nav-links {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        nav .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 15.2px;
+            transition: color 0.2s;
+        }
+        nav .nav-links a:hover,
+        nav .nav-links a.active {
+            color: #fff;
+        }
+
+        /* Hamburger */
+        .nav-hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .nav-hamburger .bar {
+            display: block;
+            width: 24px;
+            height: 3px;
+            background: #ccc;
+            border-radius: 2px;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+        .nav-hamburger.open .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        .nav-hamburger.open .bar:nth-child(2) { opacity: 0; }
+        .nav-hamburger.open .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+        /* Mobile dropdown menu */
+        .mobile-nav-menu {
+            display: none;
+            flex-direction: column;
+            background: #1a1a1a;
+        }
+        .mobile-nav-menu.open { display: flex; }
+        .mobile-nav-menu a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            font-size: 1em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 14px 24px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .mobile-nav-menu a:hover { background: #333; color: #fff; }
+
+        @media (max-width: 600px) {
+            .nav-links { display: none; }
+            .nav-hamburger { display: flex; }
+        }
     </style>
     <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
     <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
@@ -398,10 +476,39 @@
 </head>
 <body>
 
+<nav>
+    <a class="logo" href="index.html"><img src="PeachOutdoorLogo.png" alt="Peach Outdoor"></a>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="inventory.html" class="active">Inventory</a>
+        <a href="lineup.html">Lineup</a>
+        <a href="packages.html">Packages</a>
+        <a href="financing.html">Financing</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About Us</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="/blog">Blog</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+</nav>
+<div class="mobile-nav-menu" id="mobileNavMenu">
+    <a href="index.html">Home</a>
+    <a href="inventory.html" class="active">Inventory</a>
+    <a href="lineup.html">Lineup</a>
+    <a href="packages.html">Packages</a>
+    <a href="financing.html">Financing</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="/blog">Blog</a>
+</div>
     <!-- Top bar -->
     <div class="top-bar">
         <a href="index.html" class="home-link" id="backLink">&#8592; Back to Home</a>
-        <a href="index.html" class="logo-link"><img src="PeachOutdoorLogo.png" alt="Peach Outdoor"></a>
         <a href="tel:2052808838" class="call-link">&#128222; (205) 280-8838</a>
     </div>
 
@@ -867,5 +974,13 @@
             });
         })();
     </script>
+<script>
+(function(){
+    var btn=document.getElementById('navHamburger'),menu=document.getElementById('mobileNavMenu');
+    if(!btn||!menu)return;
+    btn.addEventListener('click',function(){var o=menu.classList.toggle('open');btn.classList.toggle('open',o);});
+    document.addEventListener('click',function(e){if(!btn.contains(e.target)&&!menu.contains(e.target)){menu.classList.remove('open');btn.classList.remove('open');}});
+})();
+</script>
 </body>
 </html>
