@@ -301,6 +301,8 @@ export function renderPage({ title, description, canonical, ogImage, ogType = 'w
   const head = [
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXXW7SXKZT"></script>',
+    '<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag(\'js\', new Date()); gtag(\'config\', \'G-JXXW7SXKZT\');</script>',
     '<title>' + escapeHtml(title) + '</title>',
     description ? '<meta name="description" content="' + escapeHtml(description) + '">' : '',
     robots ? '<meta name="robots" content="' + escapeHtml(robots) + '">' : '',
