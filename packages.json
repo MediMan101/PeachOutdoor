@@ -72,5 +72,78 @@
                           "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbbb/bbbb60/photo_20261203135315_f19838.jpg"
                       }
                   ]
+    },
+    {
+        "PackageID":  2,
+        "AdNumber":  17253,
+        "Slug":  "bad-boy-4025-package-17253",
+        "Name":  "BAD BOY 4025 PACKAGE",
+        "Headline":  "END OF YEAR BLOWOUT  - $500.00 REBATE",
+        "Description":  "$359/mo  GETS YOU THE ENTIRE PACKAGE\r\nTRACTOR + LOADER + 22FT 7K TRAILER + 5 FT CUTTER + 5 FT BOX BLADE",
+        "Location":  "CLA",
+        "Featured":  false,
+        "Price":  28107,
+        "MSRP_Total":  39107,
+        "Savings":  null,
+        "MonthlyPayment":  359,
+        "ItemCount":  4,
+        "AvailableCount":  4,
+        "PhotoURLs":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/2/photo_20261207115812506_8e8695.jpg"
+                      ],
+        "Items":  [
+                      {
+                          "InventoryID":  22962,
+                          "Role":  "Tractor",
+                          "IsPrimary":  true,
+                          "Manufacturer":  "BAD",
+                          "Series":  "40",
+                          "Model":  "BB4025HIL",
+                          "Description":  "BAD BOY 40 SERIES HYDRO, IND TIRE, 25HP TRACTOR WITH BBL400 LOADER",
+                          "MSRP":  31000,
+                          "Web_Price":  21759.35,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/22962_SFLN00268/photo_155427.jpg"
+                      },
+                      {
+                          "InventoryID":  25190,
+                          "Role":  "Other",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "BAD",
+                          "Series":  "BBRC",
+                          "Model":  "BBRCSC60SD",
+                          "Description":  "BAD BOY Brush Cutter 5ft Slip Clutch - SD",
+                          "MSRP":  1938,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      },
+                      {
+                          "InventoryID":  25335,
+                          "Role":  "Other",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "BAD",
+                          "Series":  "BBBB",
+                          "Model":  "BBBB60",
+                          "Description":  "BAD BOY 60\" Box Blade",
+                          "MSRP":  1174,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbbb/bbbb60/photo_20261203135315_f19838.jpg"
+                      },
+                      {
+                          "InventoryID":  27538,
+                          "Role":  "Trailer",
+                          "IsPrimary":  false,
+                          "Manufacturer":  "G2",
+                          "Series":  "7K",
+                          "Model":  "82x22 3500CH",
+                          "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+                          "MSRP":  4995,
+                          "Web_Price":  null,
+                          "Available":  true,
+                          "PrimaryPhotoURL":  ""
+                      }
+                  ]
     }
 ]
