@@ -32,34 +32,36 @@
         .hero p { font-size: 17px; opacity: 0.92; }
         .wrap { max-width: 1200px; margin: 0 auto; padding: 32px 20px 56px; }
         .status { text-align: center; color: #555; padding: 40px 0; font-size: 16px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
-        .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
-        .card.featured { outline: 3px solid #52b788; }
-        .photo { width: 100%; aspect-ratio: 4 / 3; background: #e6e6e6; display: flex; align-items: center; justify-content: center; }
-        .photo img { width: 100%; height: 100%; object-fit: cover; }
-        .photo span { color: #888; font-size: 14px; }
-        .thumbs { display: flex; gap: 6px; padding: 8px; overflow-x: auto; background: #fafafa; border-bottom: 1px solid #eee; }
-        .thumb { flex: 0 0 auto; width: 72px; height: 54px; padding: 0; border: 2px solid transparent; border-radius: 4px; overflow: hidden; background: #e6e6e6; cursor: pointer; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, 360px); justify-content: center; gap: 24px; }
+        .card { box-sizing: border-box; width: 360px; background: #fff; border: 2px solid #52b788; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+        .photo { flex: 0 0 auto; width: 100%; height: 351px; background: #dcdcdc; display: flex; align-items: center; justify-content: center; }
+        .photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .photo span { color: #666; font-size: 16px; }
+        .strip { flex: 0 0 auto; box-sizing: border-box; height: 72px; padding: 6px; display: flex; gap: 6px; overflow-x: auto; background: #fff; }
+        .thumb { flex: 0 0 auto; box-sizing: border-box; width: 84px; height: 60px; padding: 0; border: 3px solid #dcdcdc; border-radius: 0; overflow: hidden; background: #dcdcdc; cursor: pointer; }
         .thumb.on, .thumb:focus-visible { border-color: #52b788; }
         .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-        .badge { display: inline-block; align-self: flex-start; background: #52b788; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
-        .name { font-size: 21px; font-weight: 700; }
-        .headline { color: #2d6a4f; font-weight: 600; }
-        .prices { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-        .price { font-size: 30px; font-weight: 800; color: #1a1a1a; }
-        .was { color: #777; text-decoration: line-through; font-size: 16px; }
-        .save { color: #2d6a4f; font-weight: 700; }
-        .items { list-style: none; border-top: 1px solid #eee; padding-top: 10px; display: flex; flex-direction: column; gap: 8px; }
-        .items li { font-size: 15px; line-height: 1.35; }
-        .items .role { display: inline-block; min-width: 92px; color: #777; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
-        .note { font-size: 13px; color: #8a5a00; background: #fff6e0; border-radius: 6px; padding: 8px 10px; }
-        .cta { margin-top: auto; display: inline-block; text-align: center; background: #2d6a4f; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 6px; }
+        .body { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; padding: 10px 14px; }
+        .titleRow { height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+        .name { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 20px; font-weight: 700; color: #1a1a1a; white-space: nowrap; overflow: hidden; }
+        .prices { flex: 0 0 auto; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+        .price { font-size: 24px; font-weight: 800; color: #1a1a1a; }
+        .was { font-size: 13px; color: #777; text-decoration: line-through; }
+        .headline { margin: 2px 0 0; height: 24px; line-height: 24px; text-align: center; color: #2d6a4f; font-weight: 700; font-size: 16px; white-space: nowrap; overflow: hidden; }
+        .save { height: 20px; line-height: 20px; color: #2d6a4f; font-weight: 700; font-size: 13px; }
+        .desc { margin: 4px 0 0; height: 80px; overflow: hidden; font-size: 16px; line-height: 20px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; }
+        .items { list-style: none; margin: 14px 0 0; padding: 0; height: 120px; overflow: hidden; }
+        .items li { height: 20px; line-height: 20px; display: flex; align-items: center; }
+        .items .role { flex: 0 0 110px; color: #666; font-size: 11px; text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; overflow: hidden; }
+        .items .text { flex: 1 1 auto; min-width: 0; font-size: 13px; white-space: nowrap; overflow: hidden; }
+        .items .sold { color: #777; font-size: 12px; }
+        .items .more { color: #666; font-size: 13px; }
+        .note { margin-top: 10px; font-size: 13px; color: #8a5a00; background: #fff6e0; border-radius: 6px; padding: 8px 10px; }
+        .cta { margin: 10px 0 6px; display: block; width: 100%; height: 40px; border: 0; border-radius: 6px; background: #2d6a4f; color: #fff; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
         .cta:hover { background: #1b4332; }
-        button.cta { border: 0; font: inherit; font-size: 16px; cursor: pointer; }
         .askNote { font-size: 14px; color: #1b4332; background: #eef8f2; border-radius: 6px; padding: 8px 10px; }
         .askNote a { color: #1b4332; font-weight: 700; }
-        .ref { font-size: 13px; color: #777; }
+        .ref { height: 20px; line-height: 20px; font-size: 11px; color: #666; }
         .fine { text-align: center; color: #666; font-size: 13px; margin-top: 28px; }
     </style>
 </head>
@@ -100,12 +102,23 @@
                 return node;
             }
 
-            function itemLine(item) {
+            // Shrinks the text until it fits on one line, like the package builder preview.
+            function fitOneLine(node, maxPx, minPx) {
+                var size = maxPx;
+                node.style.fontSize = size + 'px';
+                while (size > minPx && node.scrollWidth > node.clientWidth) {
+                    size -= 1;
+                    node.style.fontSize = size + 'px';
+                }
+            }
+
+            function itemLine(item, fits) {
                 var li = el('li');
                 li.appendChild(el('span', 'role', item.Role || ''));
-                var title = [item.Manufacturer, item.Model, item.Description].filter(Boolean).join(' ');
-                li.appendChild(document.createTextNode(title));
-                if (item.Available === false) li.appendChild(el('span', 'ref', ' (sold; we will substitute)'));
+                var text = el('span', 'text', [item.Manufacturer, item.Model, item.Description].filter(Boolean).join(' '));
+                if (item.Available === false) text.appendChild(el('span', 'sold', ' (sold; we will substitute)'));
+                li.appendChild(text);
+                fits.push({ node: text, max: 13, min: 9 });
                 return li;
             }
 
@@ -154,46 +167,48 @@
                 }
             }
 
-            function card(p) {
-                var c = el('article', 'card' + (p.Featured ? ' featured' : ''));
+            function card(p, fits) {
+                var c = el('article', 'card');
                 var urls = photoList(p);
                 var photo = el('div', 'photo');
+                var img = null;
                 if (urls.length) {
-                    var img = el('img');
+                    img = el('img');
                     img.src = urls[0];
                     img.alt = p.Name || 'Package deal';
                     photo.appendChild(img);
-                    c.appendChild(photo);
-
-                    if (urls.length > 1) {
-                        var thumbs = el('div', 'thumbs');
-                        urls.forEach(function (url, i) {
-                            var b = el('button', 'thumb' + (i === 0 ? ' on' : ''));
-                            b.type = 'button';
-                            b.setAttribute('aria-label', 'Show photo ' + (i + 1) + ' of ' + urls.length);
-                            var t = el('img');
-                            t.src = url;
-                            t.alt = '';
-                            t.loading = 'lazy';
-                            b.appendChild(t);
-                            b.addEventListener('click', function () {
-                                img.src = url;
-                                Array.prototype.forEach.call(thumbs.children, function (x) { x.classList.remove('on'); });
-                                b.classList.add('on');
-                            });
-                            thumbs.appendChild(b);
-                        });
-                        c.appendChild(thumbs);
-                    }
                 } else {
                     photo.appendChild(el('span', '', 'Photo coming soon'));
-                    c.appendChild(photo);
                 }
+                c.appendChild(photo);
+
+                // The thumbnail strip is always there, so every card is the same height.
+                var strip = el('div', 'strip');
+                if (urls.length > 1) {
+                    urls.forEach(function (url, i) {
+                        var b = el('button', 'thumb' + (i === 0 ? ' on' : ''));
+                        b.type = 'button';
+                        b.setAttribute('aria-label', 'Show photo ' + (i + 1) + ' of ' + urls.length);
+                        var t = el('img');
+                        t.src = url;
+                        t.alt = '';
+                        t.loading = 'lazy';
+                        b.appendChild(t);
+                        b.addEventListener('click', function () {
+                            img.src = url;
+                            Array.prototype.forEach.call(strip.children, function (x) { x.classList.remove('on'); });
+                            b.classList.add('on');
+                        });
+                        strip.appendChild(b);
+                    });
+                }
+                c.appendChild(strip);
 
                 var body = el('div', 'body');
-                if (p.Featured) body.appendChild(el('span', 'badge', 'Featured'));
-                body.appendChild(el('h2', 'name', p.Name));
-                if (p.Headline) body.appendChild(el('p', 'headline', p.Headline));
+                var titleRow = el('div', 'titleRow');
+                var name = el('h2', 'name', p.Name || '');
+                titleRow.appendChild(name);
+                fits.push({ node: name, max: 20, min: 12 });
 
                 var prices = el('div', 'prices');
                 if (p.MonthlyPayment) {
@@ -202,14 +217,25 @@
                 } else {
                     if (p.Price !== null && p.Price !== undefined) prices.appendChild(el('span', 'price', money.format(p.Price)));
                     if (p.MSRP_Total) prices.appendChild(el('span', 'was', money.format(p.MSRP_Total)));
-                    if (p.Savings && p.Savings > 0) prices.appendChild(el('span', 'save', 'You save ' + money.format(p.Savings)));
                 }
-                body.appendChild(prices);
+                titleRow.appendChild(prices);
+                body.appendChild(titleRow);
 
-                if (p.Description) body.appendChild(el('p', '', p.Description));
+                var headline = el('p', 'headline', p.Headline || '');
+                body.appendChild(headline);
+                fits.push({ node: headline, max: 16, min: 11 });
 
+                var savingText = (!p.MonthlyPayment && p.Savings && p.Savings > 0) ? 'You save ' + money.format(p.Savings) : '';
+                body.appendChild(el('div', 'save', savingText));
+
+                body.appendChild(el('p', 'desc', p.Description || ''));
+
+                // Six rows at most. With more items, the last row says how many are left out.
+                var items = p.Items || [];
+                var shown = items.length > 6 ? 5 : items.length;
                 var list = el('ul', 'items');
-                (p.Items || []).forEach(function (item) { list.appendChild(itemLine(item)); });
+                items.slice(0, shown).forEach(function (item) { list.appendChild(itemLine(item, fits)); });
+                if (items.length > 6) list.appendChild(el('li', 'more', '+' + (items.length - shown) + ' more items'));
                 body.appendChild(list);
 
                 if ((p.AvailableCount || 0) < (p.ItemCount || 0)) {
@@ -223,7 +249,7 @@
                 cta.addEventListener('click', function () { askAboutPackage(p, askNote); });
                 body.appendChild(cta);
                 body.appendChild(askNote);
-                if (p.AdNumber) body.appendChild(el('div', 'ref', 'Package #' + p.AdNumber));
+                body.appendChild(el('div', 'ref', p.AdNumber ? 'Package #' + p.AdNumber : ''));
 
                 c.appendChild(body);
                 return c;
@@ -236,9 +262,12 @@
                         statusEl.textContent = 'No package deals are posted right now. Check back soon, or call us about a custom bundle.';
                         return;
                     }
-                    list.forEach(function (p) { gridEl.appendChild(card(p)); });
+                    var fits = [];
+                    list.forEach(function (p) { gridEl.appendChild(card(p, fits)); });
                     statusEl.hidden = true;
                     gridEl.hidden = false;
+                    // Text is measured only now that the grid is showing.
+                    fits.forEach(function (f) { fitOneLine(f.node, f.max, f.min); });
                 })
                 .catch(function () {
                     statusEl.textContent = 'Package deals could not be loaded right now. Please try again shortly.';
