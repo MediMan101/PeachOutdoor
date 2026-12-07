@@ -10,8 +10,8 @@
         "Featured":  true,
         "Price":  31705,
         "MSRP_Total":  32362,
-        "Savings":  657,
-        "MonthlyPayment":  null,
+        "Savings":  null,
+        "MonthlyPayment":  339,
         "ItemCount":  4,
         "AvailableCount":  4,
         "PhotoURLs":  [
