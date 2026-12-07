@@ -11,9 +11,11 @@
         "Price":  31705,
         "MSRP_Total":  32362,
         "Savings":  657,
+        "MonthlyPayment":  null,
         "ItemCount":  4,
         "AvailableCount":  4,
         "PhotoURLs":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/1/photo_20261206204822965_eb88a4.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/1/photo_20261202204914007_8b11a7.jpg"
                       ],
         "Items":  [
