@@ -196,9 +196,14 @@
                 if (p.Headline) body.appendChild(el('p', 'headline', p.Headline));
 
                 var prices = el('div', 'prices');
-                if (p.Price !== null && p.Price !== undefined) prices.appendChild(el('span', 'price', money.format(p.Price)));
-                if (p.MSRP_Total) prices.appendChild(el('span', 'was', money.format(p.MSRP_Total)));
-                if (p.Savings && p.Savings > 0) prices.appendChild(el('span', 'save', 'You save ' + money.format(p.Savings)));
+                if (p.MonthlyPayment) {
+                    // Per-month ads show the payment only; no total, "was" price or savings
+                    prices.appendChild(el('span', 'price', money.format(p.MonthlyPayment).replace(/\.00$/, '') + '/mo'));
+                } else {
+                    if (p.Price !== null && p.Price !== undefined) prices.appendChild(el('span', 'price', money.format(p.Price)));
+                    if (p.MSRP_Total) prices.appendChild(el('span', 'was', money.format(p.MSRP_Total)));
+                    if (p.Savings && p.Savings > 0) prices.appendChild(el('span', 'save', 'You save ' + money.format(p.Savings)));
+                }
                 body.appendChild(prices);
 
                 if (p.Description) body.appendChild(el('p', '', p.Description));
