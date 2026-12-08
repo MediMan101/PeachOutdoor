@@ -87,7 +87,7 @@
         "Savings":  null,
         "MonthlyPayment":  359,
         "ItemCount":  4,
-        "AvailableCount":  4,
+        "AvailableCount":  3,
         "PhotoURLs":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/2/photo_20261207115812506_8e8695.jpg"
                       ],
@@ -140,9 +140,9 @@
                           "Model":  "82x22 3500CH",
                           "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
                           "MSRP":  4995,
-                          "Web_Price":  null,
-                          "Available":  true,
-                          "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+                          "Web_Price":  4995,
+                          "Available":  false,
+                          "PrimaryPhotoURL":  ""
                       }
                   ]
     }
