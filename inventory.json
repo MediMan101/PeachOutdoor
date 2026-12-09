@@ -12539,35 +12539,6 @@
                       }
     },
     {
-        "InventoryID":  27412,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "50",
-        "Model":  "BB5045CH",
-        "Description":  "BAD BOY 50 SERIES HYDRO CAB, 48HP TRACTOR WITH BBL500C LOADER",
-        "SerialNumber":  "T45CH010199",
-        "Location":  "CLA",
-        "MSRP":  53296,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "5045",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144615_8b319b.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261130144633_8a9cc1.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/50/bb5045ch/photo_20261204153121_e14581.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27413,
         "Manufacturer":  "Bad Boy",
         "Department":  "TRACTOR",
@@ -14633,19 +14604,194 @@
                       }
     },
     {
-        "InventoryID":  27197,
+        "InventoryID":  27590,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001338",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27591,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001339",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27592,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001340",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27593,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001342",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27594,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001343",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27595,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "7K",
+        "Model":  "82x22 3500CH",
+        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001344",
+        "Location":  "CLA",
+        "MSRP":  4995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
+    },
+    {
+        "InventoryID":  27588,
         "Manufacturer":  "G2 TRAILERS",
         "Department":  "TRAILER",
         "Series":  "10K",
         "Model":  "82x22 5200CH",
         "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
-        "SerialNumber":  "73XBC222XTT001129",
+        "SerialNumber":  "73XBC222XTT001337",
         "Location":  "CLA",
         "MSRP":  5995,
-        "Web_Price":  5995,
+        "Web_Price":  null,
         "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$5,995.00",
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/10k/82x22_5200ch/photo_20261208151534_2b0459.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/10k/82x22_5200ch/photo_20261208151534_2b0459.jpg"
+    },
+    {
+        "InventoryID":  27589,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "10K",
+        "Model":  "82x22 5200CH",
+        "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001341",
+        "Location":  "CLA",
+        "MSRP":  5995,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
         "PriceDisplaySubText":  null,
         "Used":  false,
         "FeaturedItem":  false,
@@ -14690,6 +14836,31 @@
         "Model":  "82x22 5200CH",
         "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
         "SerialNumber":  "73XBC222XTT001280",
+        "Location":  "CLA",
+        "MSRP":  5995,
+        "Web_Price":  5995,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$5,995.00",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/10k/82x22_5200ch/photo_20261208151534_2b0459.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/10k/82x22_5200ch/photo_20261208151534_2b0459.jpg"
+    },
+    {
+        "InventoryID":  27197,
+        "Manufacturer":  "G2 TRAILERS",
+        "Department":  "TRAILER",
+        "Series":  "10K",
+        "Model":  "82x22 5200CH",
+        "Description":  "G2 TRAILERS 7x22 10K Trailer w/Ramps w/Brakes w/LED",
+        "SerialNumber":  "73XBC222XTT001129",
         "Location":  "CLA",
         "MSRP":  5995,
         "Web_Price":  5995,
@@ -15048,13 +15219,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27449,
@@ -15075,13 +15247,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27450,
@@ -15102,13 +15275,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27451,
@@ -15129,13 +15303,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27452,
@@ -15156,13 +15331,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27453,
@@ -15183,13 +15359,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27454,
@@ -15210,13 +15387,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27455,
@@ -15237,13 +15415,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27456,
@@ -15264,13 +15443,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27457,
@@ -15291,13 +15471,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094238_8b1703.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1160sc/photo_20261209094251_f9f3ed.jpg"
+                      ]
     },
     {
         "InventoryID":  27438,
@@ -15318,13 +15499,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27439,
@@ -15345,13 +15524,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27440,
@@ -15372,13 +15549,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27441,
@@ -15399,13 +15574,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27442,
@@ -15426,13 +15599,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27443,
@@ -15453,13 +15624,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27444,
@@ -15480,13 +15649,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27445,
@@ -15507,13 +15674,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27446,
@@ -15534,13 +15699,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  27447,
@@ -15561,13 +15724,11 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1172sc/photo_20261209094325_03f03e.jpg"
     },
     {
         "InventoryID":  25559,
@@ -15588,13 +15749,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094417_c1dec0.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094417_c1dec0.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094805_96cd2a.jpg"
+                      ]
     },
     {
         "InventoryID":  25560,
@@ -15615,13 +15777,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094417_c1dec0.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094417_c1dec0.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1206sc/photo_20261209094805_96cd2a.jpg"
+                      ]
     },
     {
         "InventoryID":  19405,
@@ -15669,13 +15832,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094508_7be696.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094508_7be696.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094519_e69eee.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094534_939f05.jpg"
+                      ]
     },
     {
         "InventoryID":  27206,
@@ -15696,13 +15861,15 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094508_7be696.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094508_7be696.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094519_e69eee.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1507/photo_20261209094534_939f05.jpg"
+                      ]
     },
     {
         "InventoryID":  27200,
@@ -15723,13 +15890,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094655_4321f0.jpg"
+                      ]
     },
     {
         "InventoryID":  27201,
@@ -15750,13 +15918,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094655_4321f0.jpg"
+                      ]
     },
     {
         "InventoryID":  27202,
@@ -15777,13 +15946,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094655_4321f0.jpg"
+                      ]
     },
     {
         "InventoryID":  27203,
@@ -15804,13 +15974,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094646_379313.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/1607/photo_20261209094655_4321f0.jpg"
+                      ]
     },
     {
         "InventoryID":  27207,
@@ -15831,13 +16002,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094851_bda447.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094851_bda447.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094933_946860.jpg"
+                      ]
     },
     {
         "InventoryID":  27208,
@@ -15858,13 +16030,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094851_bda447.jpg",
         "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
+        "PrimaryPhotoIsDefault":  true,
         "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094851_bda447.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ic/cutter/2408p/photo_20261209094933_946860.jpg"
+                      ]
     },
     {
         "InventoryID":  21924,
@@ -20037,33 +20210,6 @@
                       }
     },
     {
-        "InventoryID":  22804,
-        "Manufacturer":  "IronCraft",
-        "Department":  "IMP",
-        "Series":  "GRAPPLE",
-        "Model":  "SERG72",
-        "Description":  "IRON CRAFT 72\" Economy Single Cylinder Root Grapple",
-        "SerialNumber":  "394105",
-        "Location":  "CLA",
-        "MSRP":  1477.96,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  null,
-        "AllPhotos":  {
-
-                      }
-    },
-    {
         "InventoryID":  22810,
         "Manufacturer":  "IronCraft",
         "Department":  "IMP",
@@ -21059,6 +21205,62 @@
                       }
     },
     {
+        "InventoryID":  27596,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT1",
+        "Model":  "MT125",
+        "Description":  "LS Tractor MT125 4wd Tractor",
+        "SerialNumber":  "KLJ23091LSJ025310",
+        "Location":  "CLA",
+        "MSRP":  22689.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT125",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141354_7d34f6.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27598,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT1",
+        "Model":  "MT125",
+        "Description":  "LS Tractor MT125 4wd Tractor",
+        "SerialNumber":  "KLJ23091TSJ025300",
+        "Location":  "CLA",
+        "MSRP":  22689.6,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT125",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141232_f2d5a0.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt1/mt125/photo_20261202141354_7d34f6.jpg"
+                      ]
+    },
+    {
         "InventoryID":  27512,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -21324,6 +21526,35 @@
         "SerialNumber":  "KLJ24361ETJ003847",
         "Location":  "CLA",
         "MSRP":  28430.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT226E",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102218_37384b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102234_fc3815.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226e/photo_20261202102547_fe0cb5.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27600,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226E",
+        "Description":  "LS TRACTOR MT226E GEAR 4WD",
+        "SerialNumber":  "KLJ24361TTJ003821",
+        "Location":  "CLA",
+        "MSRP":  27450.4,
         "Web_Price":  null,
         "Monthly_Payment":  null,
         "PriceDisplayMode":  "CallForPrice",
@@ -22515,6 +22746,35 @@
                       ]
     },
     {
+        "InventoryID":  27602,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT232H",
+        "Description":  "LS TRACTOR MT232H HST ",
+        "SerialNumber":  "KLJ24441KSJ001190",
+        "Location":  "CLA",
+        "MSRP":  36700.4,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155455_234904.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  null,
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155455_234904.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155516_8b28ff.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt232h/photo_20261204155526_7fa7f3.jpg"
+                      ]
+    },
+    {
         "InventoryID":  27554,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -23290,6 +23550,34 @@
         "Model":  "MT242HE",
         "Description":  "LS TRACTOR MT242HE HST 4WD",
         "SerialNumber":  "KLJ24381ATJ001878",
+        "Location":  "CLA",
+        "MSRP":  33640,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103625_08140b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "MT242HE",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103625_08140b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242he/photo_20261202103652_788cce.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27604,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242HE",
+        "Description":  "LS TRACTOR MT242HE HST 4WD",
+        "SerialNumber":  "KLJ24381VTJ001877",
         "Location":  "CLA",
         "MSRP":  33640,
         "Web_Price":  null,
@@ -24739,31 +25027,6 @@
         "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1100/11234fhil/photo_20261202154224_be828b.jpg"
     },
     {
-        "InventoryID":  27420,
-        "Manufacturer":  "Mahindra USA",
-        "Department":  "TRACTOR",
-        "Series":  "1600",
-        "Model":  "16264FHRFIL",
-        "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
-        "SerialNumber":  "26H240940608",
-        "Location":  "CLA",
-        "MSRP":  31184,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "1626 HST",
-        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg"
-    },
-    {
         "InventoryID":  27183,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
@@ -24796,6 +25059,31 @@
         "Model":  "16264FHRFIL",
         "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
         "SerialNumber":  "26H260341721",
+        "Location":  "CLA",
+        "MSRP":  31184,
+        "Web_Price":  null,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "CallForPrice",
+        "PriceDisplayText":  "Call for Price",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "1626 HST",
+        "AllPhotos":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg"
+    },
+    {
+        "InventoryID":  27420,
+        "Manufacturer":  "Mahindra USA",
+        "Department":  "TRACTOR",
+        "Series":  "1600",
+        "Model":  "16264FHRFIL",
+        "Description":  "Mahindra 1626 4wd Hydrostatic Drive Industrial Tire w/ Loader",
+        "SerialNumber":  "26H240940608",
         "Location":  "CLA",
         "MSRP":  31184,
         "Web_Price":  null,
