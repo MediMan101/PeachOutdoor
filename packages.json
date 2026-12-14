@@ -13,7 +13,7 @@
         "Savings":  null,
         "MonthlyPayment":  339,
         "ItemCount":  4,
-        "AvailableCount":  4,
+        "AvailableCount":  2,
         "PhotoURLs":  [
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/1/photo_20261206204822965_eb88a4.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/packages/1/photo_20261202204914007_8b11a7.jpg"
@@ -29,7 +29,7 @@
                           "Description":  "LS LOADER LL3302",
                           "MSRP":  4690,
                           "Web_Price":  null,
-                          "Available":  true,
+                          "Available":  false,
                           "PrimaryPhotoURL":  ""
                       },
                       {
@@ -42,8 +42,8 @@
                           "Description":  "LS TRACTOR MT235HE HST 4WD",
                           "MSRP":  24560,
                           "Web_Price":  null,
-                          "Available":  true,
-                          "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/22240_2340002922/photo_125339.jpg"
+                          "Available":  false,
+                          "PrimaryPhotoURL":  ""
                       },
                       {
                           "InventoryID":  25190,
