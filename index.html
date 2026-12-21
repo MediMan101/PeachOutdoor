@@ -1223,10 +1223,11 @@
             /* ── HEADER ── */
             /* Stack logo on top row, brand carousel on second row */
             .site-header {
-                padding: 6px 12px 0 12px;
-                height: 110px;  /* fixed so the menu bar (top: 110px) sits directly under it */
+                padding: 4px 12px 0 12px;
+                height: 100px;  /* fixed so the menu bar (top: 100px) sits directly under it */
                 flex-direction: column;
                 align-items: center;
+                justify-content: flex-start;  /* no spare height: logo and brand row sit close together */
                 gap: 0;
                 padding-right: 12px;
             }
@@ -1248,7 +1249,7 @@
                 gap: 10px;
                 align-items: center;
                 border-top: 1px solid #eeeeee;
-                margin-top: 4px;
+                margin-top: 2px;
             }
 
             /* Brand carousel: remove absolute, takes the left side of the row */
@@ -1313,17 +1314,34 @@
                 font-size: 0.6em;
             }
 
-            /* ── NAV ── hide desktop links, show hamburger on mobile */
-            .nav-links {
+            /* ── NAV ── all pages shown at once in a two-row grid; no menu button */
+            nav {
+                top: 100px;
+            }
+
+            .nav-links,
+            .nav-hamburger {
                 display: none;
             }
 
-            .nav-hamburger {
-                display: flex;
+            .mobile-nav-menu {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                max-height: none;
+                overflow: visible;
+                transition: none;
+                background: transparent;
             }
 
-            .mobile-nav-menu {
-                display: flex;
+            .mobile-nav-menu a {
+                font-size: 10.5px;
+                font-weight: 700;
+                letter-spacing: 0.02em;
+                line-height: 1.1;
+                text-align: center;
+                white-space: nowrap;
+                padding: 6px 1px;
+                border-bottom: none;
             }
 
             /* ── HERO / VIDEO ── */
@@ -1355,7 +1373,7 @@
                 background: #1a1a1a;
                 overflow: hidden;
                 display: block;
-                padding-top: 157px;  /* clears fixed header + menu bar now that the video is gone */
+                padding-top: 148px;  /* clears fixed header (100px) + two-row page menu; checked in the browser */
                 margin-top: 0;
                 background: transparent;
             }
