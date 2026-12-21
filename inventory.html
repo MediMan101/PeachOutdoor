@@ -425,6 +425,10 @@
 
             .cards-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
             .top-bar .page-title { display: none; }
+            /* Keep the back link and the phone number on one line each. */
+            .top-bar { padding: 8px 12px; gap: 8px; }
+            .top-bar a.home-link { font-size: 0.8em; white-space: nowrap; min-width: 0; }
+            .top-bar .call-link { font-size: 0.85em; white-space: nowrap; flex-shrink: 0; }
         }
             /* ── Nav ── */
         nav {
