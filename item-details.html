@@ -1154,8 +1154,8 @@
             var mainHtml =
                 '<div class="main-photo-wrap" id="mainPhotoWrap">' +
                     '<img id="mainPhotoImg" alt="' + modelName + '"' +
-                        (firstIsVideo ? ' style="display:none"' : ' src="' + displayUrl(photos[0]) + '"') +
-                        ' loading="eager" fetchpriority="high" decoding="async">' +
+                        (firstIsVideo ? ' style="display:none"' : ' src="' + displayUrl(photos[0]) + '" data-original="' + displayUrl(photos[0]) + '"') +
+                        ' loading="eager" fetchpriority="high" decoding="async" onerror="mainPhotoOnError(this)">' +
                     '<video id="mainPhotoVideo" controls playsinline preload="metadata"' +
                         (firstIsVideo ? ' style="display:block" src="' + photos[0] + '"' : '') + '></video>' +
                     (photos.length > 1 ?
@@ -1219,6 +1219,8 @@
                     vid.style.display = 'none';
                 }
                 img.style.display = '';
+                img.dataset.original = url;
+                img.dataset.fallbackStep = '0';
                 img.src = url;
             }
             document.querySelectorAll('.thumb').forEach(function(t, i) {
@@ -1283,6 +1285,18 @@
         // Only Bunny .jpg URLs have derivatives — everything else passes
         // through. Pair with data-full + onerror so a photo whose variants
         // haven't been generated yet still shows.
+        // The main viewer shows the full-size original. If that file is missing
+        // from the CDN (the _400/_800 copies can outlive it), step down to the
+        // 800px copy, then the 400px copy, so the photo still shows. Each step
+        // runs at most once, so a photo that exists nowhere just stays blank.
+        function mainPhotoOnError(img) {
+            var step = Number(img.dataset.fallbackStep || 0);
+            var widths = [800, 400];
+            if (step >= widths.length || !img.dataset.original) return;
+            img.dataset.fallbackStep = String(step + 1);
+            img.src = photoVariant(img.dataset.original, widths[step]);
+        }
+
         function photoVariant(url, width) {
             if (typeof url !== 'string' || !width) return url;
             if (url.indexOf('peachoutdoor.b-cdn.net/') === -1) return url;
