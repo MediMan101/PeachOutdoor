@@ -92,6 +92,16 @@
             top: 20px;
         }
         .sidebar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            border: 0;
+            margin: 0;
+            font-family: inherit;
+            line-height: inherit;
+            text-align: left;
+            cursor: default;
             background: #1a1a1a;
             color: #fff;
             padding: 16px 20px;
@@ -100,6 +110,8 @@
             letter-spacing: 0.12em;
             text-transform: uppercase;
         }
+        .sidebar-header .label-mobile { display: none; }
+        .sidebar-header .chevron { display: none; }
         .sidebar-body { padding: 20px; }
         .filter-group {
             margin-bottom: 20px;
@@ -388,6 +400,27 @@
 
             .page-layout { flex-direction: column; padding: 16px; }
             .sidebar { width: 100%; position: static; }
+
+            /* Search panel on phones: a compact bar that opens into its own
+               scrolling box, so the results stay visible below it. */
+            .sidebar-header { cursor: pointer; padding: 14px 16px; }
+            .sidebar-header .label-desktop { display: none; }
+            .sidebar-header .label-mobile { display: inline; }
+            .sidebar-header .chevron {
+                display: inline-block;
+                font-size: 1.2em;
+                line-height: 1;
+                transition: transform 0.2s;
+            }
+            .sidebar.collapsed .sidebar-header .chevron { transform: rotate(-90deg); }
+            .sidebar-body {
+                max-height: 55vh;
+                overflow-y: auto;
+                overscroll-behavior: contain;
+                -webkit-overflow-scrolling: touch;
+            }
+            .sidebar.collapsed .sidebar-body { display: none; }
+
             .cards-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
             .top-bar .page-title { display: none; }
         }
@@ -516,8 +549,12 @@
 
         <!-- Sidebar filters -->
         <aside class="sidebar">
-            <div class="sidebar-header">Refine Search</div>
-            <div class="sidebar-body">
+            <button type="button" class="sidebar-header" id="refineToggle" aria-expanded="true" aria-controls="refineBody">
+                <span class="label-desktop">Refine Search</span>
+                <span class="label-mobile">Refine Inventory Search</span>
+                <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="sidebar-body" id="refineBody">
 
                 <div class="filter-group">
                     <label>Keyword Search</label>
@@ -902,6 +939,19 @@
             window.history.replaceState({}, '', window.location.pathname);
             filterInventory();
         });
+
+        // Phone: the search panel starts folded and opens on tap.
+        // On desktop the CSS ignores the collapsed class, so this has no effect there.
+        (function () {
+            const panel = document.querySelector('.sidebar');
+            const toggle = document.getElementById('refineToggle');
+            panel.classList.add('collapsed');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.addEventListener('click', () => {
+                const folded = panel.classList.toggle('collapsed');
+                toggle.setAttribute('aria-expanded', folded ? 'false' : 'true');
+            });
+        })();
 
         loadInventory();
     </script>
