@@ -271,8 +271,8 @@ function renderGallery(photos, modelName) {
     let mainHtml =
         '<div class="main-photo-wrap" id="mainPhotoWrap">' +
             '<img id="mainPhotoImg" alt="' + alt + '"' +
-                (firstIsVideo ? ' style="display:none"' : ' src="' + escapeHtml(photos[0]) + '"') +
-                ' loading="eager" fetchpriority="high" decoding="async">' +
+                (firstIsVideo ? ' style="display:none"' : ' src="' + escapeHtml(photos[0]) + '" data-original="' + escapeHtml(photos[0]) + '"') +
+                ' loading="eager" fetchpriority="high" decoding="async" onerror="mainPhotoOnError(this)">' +
             '<video id="mainPhotoVideo" controls playsinline preload="metadata"' +
                 (firstIsVideo ? ' style="display:block" src="' + escapeHtml(photos[0]) + '"' : '') + '></video>' +
             (photos.length > 1
