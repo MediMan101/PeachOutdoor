@@ -1,5 +1,6 @@
-// Shared helpers for the articles table: validation, sanitising, SQL and
-// server-rendered HTML. Used by the webhook and blog functions.
+// Shared helpers for article data: validation, sanitising, row building and
+// server-rendered HTML and sitemaps. Used by the GrandRanker receiver and by
+// build-blog.mjs at deploy time. No database access in here.
 //
 // Not in netlify/functions/ on purpose: Netlify treats files there as
 // functions. esbuild bundles this file into each function that imports it.
@@ -111,83 +112,6 @@ export function buildArticleRow(item, now = new Date().toISOString()) {
     published_at: parseTimestamp(item.publish_date),
     updated_at: parseTimestamp(item.updated_at) || now,
   };
-}
-
-// ─── Database access (db is an object with a pg-style pool.query) ─────────
-
-const UPSERT_SQL = `
-  INSERT INTO articles (
-    external_id, title, slug, content_html, content_markdown, meta_title,
-    meta_description, subtitle, category, author_name, image_url, read_time,
-    word_count, tags, faqs, json_ld_schema, language_code, published_at, updated_at
-  ) VALUES (
-    $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13,
-    $14::json, $15::json, $16::json, $17, $18, $19
-  )
-  ON CONFLICT (external_id) DO UPDATE SET
-    title = EXCLUDED.title,
-    slug = EXCLUDED.slug,
-    content_html = EXCLUDED.content_html,
-    content_markdown = EXCLUDED.content_markdown,
-    meta_title = EXCLUDED.meta_title,
-    meta_description = EXCLUDED.meta_description,
-    subtitle = EXCLUDED.subtitle,
-    category = EXCLUDED.category,
-    author_name = EXCLUDED.author_name,
-    image_url = EXCLUDED.image_url,
-    read_time = EXCLUDED.read_time,
-    word_count = EXCLUDED.word_count,
-    tags = EXCLUDED.tags,
-    faqs = EXCLUDED.faqs,
-    json_ld_schema = EXCLUDED.json_ld_schema,
-    language_code = EXCLUDED.language_code,
-    published_at = EXCLUDED.published_at,
-    updated_at = EXCLUDED.updated_at
-`;
-
-export async function upsertArticle(db, row) {
-  // slug is unique. If another article already uses this slug, add a short
-  // suffix from the id rather than failing the whole delivery.
-  const clash = await db.pool.query(
-    'SELECT 1 FROM articles WHERE slug = $1 AND external_id <> $2 LIMIT 1',
-    [row.slug, row.external_id]
-  );
-  if (clash.rows.length) {
-    const suffix = row.external_id.replace(/[^a-zA-Z0-9]/g, '').slice(0, 8).toLowerCase();
-    row = { ...row, slug: row.slug + '-' + suffix };
-  }
-
-  await db.pool.query(UPSERT_SQL, [
-    row.external_id, row.title, row.slug, row.content_html, row.content_markdown,
-    row.meta_title, row.meta_description, row.subtitle, row.category, row.author_name,
-    row.image_url, row.read_time, row.word_count, row.tags, row.faqs,
-    row.json_ld_schema, row.language_code, row.published_at, row.updated_at,
-  ]);
-  return row.slug;
-}
-
-export async function deleteArticle(db, externalId) {
-  const result = await db.pool.query('DELETE FROM articles WHERE external_id = $1', [String(externalId)]);
-  return result.rowCount ?? 0;
-}
-
-export async function listArticles(db) {
-  const result = await db.pool.query(`
-    SELECT slug, title, meta_description, category, image_url, published_at, updated_at
-    FROM articles
-    ORDER BY published_at DESC NULLS LAST, updated_at DESC`);
-  return result.rows;
-}
-
-export async function getArticleBySlug(db, slug) {
-  const result = await db.pool.query('SELECT * FROM articles WHERE slug = $1 LIMIT 1', [slug]);
-  return result.rows[0] || null;
-}
-
-export async function listSitemapRows(db) {
-  const result = await db.pool.query(
-    'SELECT slug, updated_at FROM articles ORDER BY updated_at DESC');
-  return result.rows;
 }
 
 // ─── HTML output ──────────────────────────────────────────────────────────
@@ -405,4 +329,40 @@ export function renderNotFound() {
     body: `    <h1>Article not found</h1>
     <p>That article is not here. <a href="/blog">Back to the blog</a>.</p>`,
   });
+}
+
+// ─── Sitemaps ─────────────────────────────────────────────────────────────
+
+function xmlEscape(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// rows: article rows, newest updated first. Adds the blog hub and every article.
+export function renderBlogSitemap(rows) {
+  const urls = [];
+  const newest = rows.length && rows[0].updated_at ? new Date(rows[0].updated_at).toISOString() : null;
+  urls.push(`  <url>\n    <loc>${SITE_URL}/blog</loc>${newest ? `\n    <lastmod>${newest}</lastmod>` : ''}\n  </url>`);
+  for (const r of rows) {
+    const lastmod = r.updated_at ? new Date(r.updated_at).toISOString() : null;
+    urls.push(`  <url>\n    <loc>${xmlEscape(SITE_URL + '/blog/' + r.slug)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}\n  </url>`);
+  }
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join('\n')}
+</urlset>
+`;
+}
+
+// Sitemap index: the site sitemap written by build.js and the blog sitemap.
+export function renderSitemapIndex(blogLastmod) {
+  const blog = blogLastmod
+    ? `\n  <sitemap>\n    <loc>${SITE_URL}/sitemap-blog.xml</loc>\n    <lastmod>${blogLastmod}</lastmod>\n  </sitemap>`
+    : `\n  <sitemap>\n    <loc>${SITE_URL}/sitemap-blog.xml</loc>\n  </sitemap>`;
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${SITE_URL}/sitemap-site.xml</loc>
+  </sitemap>${blog}
+</sitemapindex>
+`;
 }
