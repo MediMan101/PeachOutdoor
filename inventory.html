@@ -416,7 +416,9 @@
             .sidebar-body {
                 max-height: 55vh;
                 overflow-y: auto;
-                overscroll-behavior: contain;
+                /* Default chaining: when the panel reaches its end, the page
+                   keeps scrolling. (contain blocked this.) */
+                overscroll-behavior: auto;
                 -webkit-overflow-scrolling: touch;
             }
             .sidebar.collapsed .sidebar-body { display: none; }
