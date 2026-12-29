@@ -808,64 +808,6 @@
     {
         "Specs":  {
                       "Engine":  {
-                                     "Engine Type":  "4 Cylinder, Water-Cooled Diesel",
-                                     "Engine Model":  "A2300T3-UTR_4",
-                                     "Rated HP":  "55",
-                                     "Rated Speed (RPM)":  "2,600",
-                                     "Displacement (cu. in)":  "139.5",
-                                     "Number of Cylinders":  "4",
-                                     "Fuel Tank (gal)":  "11.8",
-                                     "Emissions":  "DPF / DOC",
-                                     "Fuel Type":  "Diesel",
-                                     "Fuel System":  "Water-Cooled Diesel"
-                                 },
-                      "Drive Train":  {
-                                          "Transmission":  "Synchro Shuttle",
-                                          "Number of Speeds":  "16F / 16R"
-                                      },
-                      "PTO":  {
-                                  "Max PTO Power (HP)":  "44",
-                                  "PTO Speed 540 / 540E (RPM)":  "584 / 791"
-                              },
-                      "Hydraulics":  {
-                                         "Implement Pump (gpm)":  "11.4",
-                                         "Steering Pump (gpm)":  "5",
-                                         "Total Flow (gpm)":  "16.4",
-                                         "3-Point Category":  "CAT 1",
-                                         "Hitch Lift Capacity (lbs)":  "3,306",
-                                         "3-Point Lift @ 24\" (lbs)":  "2,425"
-                                     },
-                      "Loader":  {
-                                     "Loader Model":  "BBL500",
-                                     "Loader Lift Capacity (lbs)":  "2,700",
-                                     "Max Lift Height (in)":  "106.6",
-                                     "Digging Depth (in)":  "3.1",
-                                     "Breakout Force (lbs)":  "3,660",
-                                     "Bucket Size (in)":  "72"
-                                 },
-                      "Backhoe":  {
-                                      "Optional Backhoe":  "BBH500, 91.2 in dig depth",
-                                      "Max Dig Depth (in)":  "91.2"
-                                  },
-                      "Dimensions":  {
-                                         "Overall Length (in)":  "127.4",
-                                         "Overall Width (in)":  "64.9",
-                                         "Overall Height (in)":  "98.4",
-                                         "Wheelbase (in)":  "71.1",
-                                         "Ground Clearance (in)":  "15.5",
-                                         "Weight (lbs)":  "3,836"
-                                     },
-                      "Warranty":  {
-                                       "Powertrain Warranty":  "6-Year"
-                                   }
-                  },
-        "Manufacturer":  "BAD",
-        "Series":  "50",
-        "Model":  "BAD|50|BB5055SIL"
-    },
-    {
-        "Specs":  {
-                      "Engine":  {
                                      "Engine Type":  "747cc Air-Cooled V-Twin, Gasoline",
                                      "Engine Model":  "Kohler Pro 7000 KT726",
                                      "Engine HP":  "26"
@@ -3263,6 +3205,34 @@
         "Manufacturer":  "MAH",
         "Series":  "6000",
         "Model":  "MAH|6000|60754FPAL"
+    },
+    {
+        "Specs":  {
+                      "Engine":  {
+                                     "Engine HP":  "71 HP",
+                                     "Engine Type":  "4-Stroke, Water-Cooled Diesel, mCRD Tier 4 (No DPF)",
+                                     "Cylinders":  "4"
+                                 },
+                      "Drive Train":  {
+                                          "Transmission":  "Power Shuttle",
+                                          "Drive":  "4WD"
+                                      },
+                      "PTO":  {
+                                  "PTO Type":  "Independent"
+                              },
+                      "Hydraulics":  {
+                                         "3-Point Hitch Lift (lbs)":  "4,840"
+                                     },
+                      "Loader":  {
+                                     "Loader Lift Capacity (lbs)":  "3,609"
+                                 },
+                      "Warranty":  {
+                                       "Powertrain Warranty":  "7-Year / 3,000 Hour No-Deductible"
+                                   }
+                  },
+        "Manufacturer":  "MAH",
+        "Series":  "6000",
+        "Model":  "MAH|6000|6075B"
     },
     {
         "Specs":  {
