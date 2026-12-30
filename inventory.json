@@ -3858,34 +3858,6 @@
                       ]
     },
     {
-        "InventoryID":  25853,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "IMP",
-        "Series":  "BBBB",
-        "Model":  "BBBB60",
-        "Description":  "BAD BOY 60\" Box Blade",
-        "SerialNumber":  "BBBB60BK08260077",
-        "Location":  "CLA",
-        "MSRP":  1174,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbbb/bbbb60/photo_20261203135315_f19838.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "BAD|BBBB|BBBB60",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbbb/bbbb60/photo_20261203135315_f19838.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbbb/bbbb60/photo_20261229153108_4e6f84.jpg"
-                      ]
-    },
-    {
         "InventoryID":  25855,
         "Manufacturer":  "Bad Boy",
         "Department":  "IMP",
@@ -6082,33 +6054,6 @@
                       ]
     },
     {
-        "InventoryID":  24784,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "IMP",
-        "Series":  "BBFPF",
-        "Model":  "BBFPF48",
-        "Description":  "BAD BOY QA Front Pallet Fork",
-        "SerialNumber":  "BBFPF4804260173",
-        "Location":  "CLA",
-        "MSRP":  1286,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfpf/bbfpf48/photo_20261203141457_bc26fe.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "BAD|BBFPF|BBFPF48",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbfpf/bbfpf48/photo_20261203141457_bc26fe.jpg"
-                      ]
-    },
-    {
         "InventoryID":  24795,
         "Manufacturer":  "Bad Boy",
         "Department":  "IMP",
@@ -7741,34 +7686,6 @@
         "Model":  "BBRCSC60SD",
         "Description":  "BAD BOY Brush Cutter 5ft Slip Clutch - SD",
         "SerialNumber":  "BBRCSC60SDBK09260084",
-        "Location":  "CLA",
-        "MSRP":  1938,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbrc/bbrcsc60sd/photo_20261208135258_64e1bd.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "BAD|BBRC|BBRCSC60SD",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbrc/bbrcsc60sd/photo_20261208135258_64e1bd.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/bbrc/bbrcsc60sd/photo_20261229152144_bf12a8.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  26028,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "IMP",
-        "Series":  "BBRC",
-        "Model":  "BBRCSC60SD",
-        "Description":  "BAD BOY Brush Cutter 5ft Slip Clutch - SD",
-        "SerialNumber":  "BBRCSC60SDBK09260085",
         "Location":  "CLA",
         "MSRP":  1938,
         "Web_Price":  null,
@@ -10546,13 +10463,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142644_3e8a93.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142658_876a0b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "BAD|MAVERICK|BMH48FX691",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142644_3e8a93.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142658_876a0b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142658_876a0b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/maverick/bmh48fx691/photo_20261208142644_3e8a93.jpg"
                       ]
     },
     {
@@ -10828,14 +10745,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143046_40e4da.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143100_b42369.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "BAD|RAMBLER|BMZ42FR651",
         "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143100_b42369.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143046_40e4da.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143056_644a00.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143100_b42369.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rambler/bmz42fr651/photo_20261208143056_644a00.jpg"
                       ]
     },
     {
@@ -11029,13 +10946,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143401_c2d8d6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143408_2fed8c.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "BAD|ROGUE|BRG6135KA",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143401_c2d8d6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143408_2fed8c.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143401_c2d8d6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/rogue/brg6135ka/photo_20261208143415_1462b1.jpg"
                       ]
     },
@@ -11058,14 +10975,14 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142242_b00200.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142300_7bd796.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "BAD|ELITE|BZ54KT745P",
         "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142300_7bd796.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142242_b00200.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142248_369830.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142300_7bd796.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bz54kt745p/photo_20261208142248_369830.jpg"
                       ]
     },
     {
@@ -11115,13 +11032,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142452_06a4cb.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142458_0c8298.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "BAD|ELITE|BZS54FR730",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142452_06a4cb.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142458_0c8298.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142452_06a4cb.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/elite/bzs54fr730/photo_20261208142513_c773fa.jpg"
                       ]
     },
@@ -12148,35 +12065,6 @@
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161440.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161449.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/23492_TFLR00066/photo_161458.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  23293,
-        "Manufacturer":  "Bad Boy",
-        "Department":  "TRACTOR",
-        "Series":  "40",
-        "Model":  "BB4035CHIL",
-        "Description":  "BAD BOY 40 SERIES CAB, HYDRO, IND TIRE, 35HP TRACTOR WITH BBL400C LOADER",
-        "SerialNumber":  "RFLR00197",
-        "Location":  "CLA",
-        "MSRP":  45832,
-        "Web_Price":  33610,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$33,610.00",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "See Dealer for Details.",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "BAD|40|BB4035CHIL",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143917_37c92b.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130143943_d8a0bd.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/bad/40/bb4035chil/photo_20261130144006_b58495.jpg"
                       ]
     },
     {
@@ -14529,33 +14417,6 @@
         "Model":  "82x22 3500CH",
         "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
         "SerialNumber":  "73XBC222XTT001360",
-        "Location":  "CLA",
-        "MSRP":  4995,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "G2|7K|82X22 3500CH",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/g2/7k/82x22_3500ch/photo_20261208151713_abfac3.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27666,
-        "Manufacturer":  "G2 TRAILERS",
-        "Department":  "TRAILER",
-        "Series":  "7K",
-        "Model":  "82x22 3500CH",
-        "Description":  "G2 TRAILERS 7x22 7K Trailer w/Ramps w/Brakes w/LED",
-        "SerialNumber":  "73XBC222XTT001365",
         "Location":  "CLA",
         "MSRP":  4995,
         "Web_Price":  null,
@@ -22459,35 +22320,6 @@
                       ]
     },
     {
-        "InventoryID":  27576,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT226HE",
-        "Description":  "LS TRACTOR MT226HE HST 4WD",
-        "SerialNumber":  "KLJ24361CTJ003355",
-        "Location":  "CLA",
-        "MSRP":  29850.8,
-        "Web_Price":  29710.8,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$29,710.80",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103216_965b50.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "LS|MT2|MT226HE",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103216_965b50.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103224_24cb31.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103236_2157e1.jpg"
-                      ]
-    },
-    {
         "InventoryID":  27683,
         "Manufacturer":  "LS Tractor",
         "Department":  "TRACTOR",
@@ -22503,6 +22335,35 @@
         "PriceDisplayText":  "Call for Price",
         "PriceDisplaySubText":  null,
         "Used":  true,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103216_965b50.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "LS|MT2|MT226HE",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103216_965b50.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103224_24cb31.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt226he/photo_20261202103236_2157e1.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27576,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT226HE",
+        "Description":  "LS TRACTOR MT226HE HST 4WD",
+        "SerialNumber":  "KLJ24361CTJ003355",
+        "Location":  "CLA",
+        "MSRP":  29850.8,
+        "Web_Price":  29710.8,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$29,710.80",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
@@ -23389,41 +23250,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT2|MT242H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
-                      ]
-    },
-    {
-        "InventoryID":  27612,
-        "Manufacturer":  "LS Tractor",
-        "Department":  "TRACTOR",
-        "Series":  "MT2",
-        "Model":  "MT242H",
-        "Description":  "LS TRACTOR MT242H HST 4WD",
-        "SerialNumber":  "KLJ24411HTJ002872",
-        "Location":  "CLA",
-        "MSRP":  39288.8,
-        "Web_Price":  39288.8,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "Price",
-        "PriceDisplayText":  "$39,288.80",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  true,
-        "SpecModel":  "LS|MT2|MT242H",
-        "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
                       ]
     },
     {
@@ -23445,13 +23278,41 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT2|MT242H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
+                      ]
+    },
+    {
+        "InventoryID":  27612,
+        "Manufacturer":  "LS Tractor",
+        "Department":  "TRACTOR",
+        "Series":  "MT2",
+        "Model":  "MT242H",
+        "Description":  "LS TRACTOR MT242H HST 4WD",
+        "SerialNumber":  "KLJ24411HTJ002872",
+        "Location":  "CLA",
+        "MSRP":  39288.8,
+        "Web_Price":  39288.8,
+        "Monthly_Payment":  null,
+        "PriceDisplayMode":  "Price",
+        "PriceDisplayText":  "$39,288.80",
+        "PriceDisplaySubText":  null,
+        "Used":  false,
+        "FeaturedItem":  false,
+        "Notes":  "",
+        "AboutThisItem":  "",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+        "PrimaryVideoURL":  null,
+        "PrimaryPhotoIsDefault":  true,
+        "SpecModel":  "LS|MT2|MT242H",
+        "AllPhotos":  [
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
                       ]
     },
     {
@@ -23473,13 +23334,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT2|MT242H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
                       ]
     },
     {
@@ -23501,13 +23362,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT2|MT242H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
                       ]
     },
     {
@@ -23529,13 +23390,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT2|MT242H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102915_5f1f7b.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt2/mt242h/photo_20261218102907_f8dbab.jpg"
                       ]
     },
     {
@@ -23735,7 +23596,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342/photo_20261202143326_8e1510.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342/photo_20261202143326_8e1510.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342/photo_20261230113344_a3f514.jpg"
                       ]
     },
     {
@@ -23762,7 +23624,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23789,7 +23652,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23816,7 +23680,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23874,7 +23739,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23901,7 +23767,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23928,7 +23795,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23955,7 +23823,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -23982,7 +23851,8 @@
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT3|MT342H",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261202143512_ff5642.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt3/mt342h/photo_20261230113403_50b6f6.jpg"
                       ]
     },
     {
@@ -24649,13 +24519,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144549_d9db62.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144555_c72509.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "LS|MT5|MT573C",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144549_d9db62.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144555_c72509.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144555_c72509.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/ls/mt5/mt573c/photo_20261202144549_d9db62.jpg"
                       ]
     },
     {
@@ -24956,33 +24826,6 @@
                       ]
     },
     {
-        "InventoryID":  27685,
-        "Manufacturer":  "Mahindra USA",
-        "Department":  "BACKHOE",
-        "Series":  "6000",
-        "Model":  "6075B",
-        "Description":  "Mahindra 6075 Backhoe 65B with 18\" Bucket",
-        "SerialNumber":  "116253000320",
-        "Location":  "CLA",
-        "MSRP":  9880,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  false,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "MAH|6000|6075B",
-        "AllPhotos":  [
-
-                      ]
-    },
-    {
         "InventoryID":  27416,
         "Manufacturer":  "Mahindra USA",
         "Department":  "BACKHOE",
@@ -25111,13 +24954,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25140,13 +24983,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25169,13 +25012,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25198,13 +25041,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25227,13 +25070,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25256,13 +25099,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|1600|16264FHRFIL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103728_5c601a.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261202154300_9317b6.jpg",
                           "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/1600/16264fhrfil/photo_20261218103742_d2ab81.jpg"
                       ]
     },
@@ -25840,33 +25683,6 @@
                       ]
     },
     {
-        "InventoryID":  27674,
-        "Manufacturer":  "Mahindra USA",
-        "Department":  "TRACTOR",
-        "Series":  "6000",
-        "Model":  "60654FPAL",
-        "Description":  "USED - Mahindra 6065 4wd Power Shuttle Ag Tire w/Loader",
-        "SerialNumber":  "MP4S2177",
-        "Location":  "CLA",
-        "MSRP":  46780,
-        "Web_Price":  null,
-        "Monthly_Payment":  null,
-        "PriceDisplayMode":  "CallForPrice",
-        "PriceDisplayText":  "Call for Price",
-        "PriceDisplaySubText":  null,
-        "Used":  true,
-        "FeaturedItem":  false,
-        "Notes":  "",
-        "AboutThisItem":  "",
-        "PrimaryPhotoURL":  null,
-        "PrimaryVideoURL":  null,
-        "PrimaryPhotoIsDefault":  false,
-        "SpecModel":  "MAH|6000|60654FPAL",
-        "AllPhotos":  [
-
-                      ]
-    },
-    {
         "InventoryID":  25167,
         "Manufacturer":  "Mahindra USA",
         "Department":  "TRACTOR",
@@ -25885,13 +25701,13 @@
         "FeaturedItem":  false,
         "Notes":  "",
         "AboutThisItem":  "",
-        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261204155053_3d9d67.jpg",
+        "PrimaryPhotoURL":  "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261218103152_aba004.jpg",
         "PrimaryVideoURL":  null,
         "PrimaryPhotoIsDefault":  true,
         "SpecModel":  "MAH|6000|60654FPIKL",
         "AllPhotos":  [
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261204155053_3d9d67.jpg",
-                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261218103152_aba004.jpg"
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261218103152_aba004.jpg",
+                          "https://peachoutdoor.b-cdn.net/peachoutdoor/defaults/mah/6000/60654fpikl/photo_20261204155053_3d9d67.jpg"
                       ]
     },
     {

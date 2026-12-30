@@ -3146,35 +3146,6 @@
                   },
         "Manufacturer":  "MAH",
         "Series":  "6000",
-        "Model":  "MAH|6000|60654FPAL"
-    },
-    {
-        "Specs":  {
-                      "Engine":  {
-                                     "Engine HP":  "62 HP",
-                                     "Engine Type":  "4-Stroke, Water-Cooled Diesel, mCRD Tier 4 (No DPF)",
-                                     "Cylinders":  "4",
-                                     "Fuel Type":  "Diesel"
-                                 },
-                      "Drive Train":  {
-                                          "Transmission":  "Power Shuttle",
-                                          "Drive":  "4WD"
-                                      },
-                      "PTO":  {
-                                  "PTO Type":  "Independent"
-                              },
-                      "Hydraulics":  {
-                                         "3-Point Hitch Lift (lbs)":  "4,840"
-                                     },
-                      "Loader":  {
-                                     "Loader Lift Capacity (lbs)":  "3,609"
-                                 },
-                      "Warranty":  {
-                                       "Powertrain Warranty":  "7-Year / 3,000 Hour No-Deductible"
-                                   }
-                  },
-        "Manufacturer":  "MAH",
-        "Series":  "6000",
         "Model":  "MAH|6000|60654FPIKL"
     },
     {
@@ -3205,34 +3176,6 @@
         "Manufacturer":  "MAH",
         "Series":  "6000",
         "Model":  "MAH|6000|60754FPAL"
-    },
-    {
-        "Specs":  {
-                      "Engine":  {
-                                     "Engine HP":  "71 HP",
-                                     "Engine Type":  "4-Stroke, Water-Cooled Diesel, mCRD Tier 4 (No DPF)",
-                                     "Cylinders":  "4"
-                                 },
-                      "Drive Train":  {
-                                          "Transmission":  "Power Shuttle",
-                                          "Drive":  "4WD"
-                                      },
-                      "PTO":  {
-                                  "PTO Type":  "Independent"
-                              },
-                      "Hydraulics":  {
-                                         "3-Point Hitch Lift (lbs)":  "4,840"
-                                     },
-                      "Loader":  {
-                                     "Loader Lift Capacity (lbs)":  "3,609"
-                                 },
-                      "Warranty":  {
-                                       "Powertrain Warranty":  "7-Year / 3,000 Hour No-Deductible"
-                                   }
-                  },
-        "Manufacturer":  "MAH",
-        "Series":  "6000",
-        "Model":  "MAH|6000|6075B"
     },
     {
         "Specs":  {
