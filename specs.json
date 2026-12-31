@@ -3000,32 +3000,6 @@
     {
         "Specs":  {
                       "Engine":  {
-                                     "Engine HP":  "48 HP",
-                                     "Engine Type":  "4-Stroke, Water-Cooled Diesel, mCRD Tier 4 (No DPF)",
-                                     "Cylinders":  "4",
-                                     "Fuel Type":  "Diesel"
-                                 },
-                      "Drive Train":  {
-                                          "Transmission":  "Gear (Synchro)",
-                                          "Drive":  "4WD"
-                                      },
-                      "PTO":  {
-                                  "PTO Type":  "Independent"
-                              },
-                      "Hydraulics":  {
-                                         "3-Point Hitch Lift (lbs)":  "3,527"
-                                     },
-                      "Loader":  {
-                                     "Loader Lift Capacity (lbs)":  "2,866"
-                                 }
-                  },
-        "Manufacturer":  "MAH",
-        "Series":  "4500",
-        "Model":  "MAH|4500|45504IFLSK"
-    },
-    {
-        "Specs":  {
-                      "Engine":  {
                                      "Engine HP":  "45 HP",
                                      "Fuel Type":  "Diesel"
                                  },
